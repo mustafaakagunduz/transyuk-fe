@@ -1,7 +1,5 @@
-"use client"
-
 import { useEffect, useState } from 'react';
-import { useRouter } from 'next/navigation';
+import { useNavigate } from 'react-router';
 import { useAuth } from "@/context/AuthContext";
 import ProtectedRoute from "@/components/auth/ProtectedRoute";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -27,16 +25,16 @@ import carrierService from "@/services/carrierService";
 
 export default function CarrierEcoScorePage() {
     const { user, isAuthenticated, isLoading } = useAuth();
-    const router = useRouter();
+    const navigate = useNavigate();
     const { toast } = useToast();
     const [loading, setLoading] = useState(true);
     const [statistics, setStatistics] = useState<any>(null);
 
     useEffect(() => {
         if (!isLoading && (!isAuthenticated || user?.role !== 'CARRIER')) {
-            router.push('/dashboard');
+            navigate('/dashboard');
         }
-    }, [isLoading, isAuthenticated, user, router]);
+    }, [isLoading, isAuthenticated, user, navigate]);
 
     useEffect(() => {
         const loadData = async () => {
@@ -92,7 +90,7 @@ export default function CarrierEcoScorePage() {
                     <div className="flex items-center gap-4 mb-6 md:mb-8">
                         <Button
                             variant="outline"
-                            onClick={() => router.back()}
+                            onClick={() => navigate(-1)}
                             className="flex items-center gap-2"
                         >
                             <ArrowLeft className="h-4 w-4" />

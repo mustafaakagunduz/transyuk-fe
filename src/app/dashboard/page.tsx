@@ -1,9 +1,7 @@
-"use client"
-
 import { useAuth } from "@/context/AuthContext";
 import { Card, CardContent } from "@/components/ui/card";
 import { useLanguage } from "@/context/LanguageContext";
-import { useRouter } from "next/navigation";
+import { useNavigate } from 'react-router';
 import { useEffect } from "react";
 
 const getDashboardRoute = (role: string): string => {
@@ -26,16 +24,16 @@ const getDashboardRoute = (role: string): string => {
 export default function Dashboard() {
     const { user, isLoading } = useAuth();
     const { t } = useLanguage();
-    const router = useRouter();
+    const navigate = useNavigate();
 
     useEffect(() => {
         if (user?.role) {
             const roleBasedRoute = getDashboardRoute(user.role);
             if (roleBasedRoute !== '/dashboard') {
-                router.replace(roleBasedRoute);
+                navigate(roleBasedRoute, { replace: true });
             }
         }
-    }, [user, router]);
+    }, [user, navigate]);
 
     // Sadece loading kontrolü - middleware protected route kontrolü yapıyor
     if (isLoading) {

@@ -1,7 +1,5 @@
-"use client"
-
 import { useEffect, useState } from 'react';
-import { useRouter } from 'next/navigation';
+import { useNavigate } from 'react-router';
 import { useAuth } from "@/context/AuthContext";
 import ProtectedRoute from "@/components/auth/ProtectedRoute";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -36,7 +34,7 @@ import type { Ship as ShipType } from '@/services/shipService';
 
 export default function ShipPortfolio() {
     const { user, isAuthenticated, isLoading } = useAuth();
-    const router = useRouter();
+    const navigate = useNavigate();
     const { t } = useLanguage();
     const dispatch = useAppDispatch();
     const { toast } = useToast();
@@ -58,9 +56,9 @@ export default function ShipPortfolio() {
     // Redirect if not broker
     useEffect(() => {
         if (!isLoading && (!isAuthenticated || user?.role !== 'BROKER')) {
-            router.push('/dashboard');
+            navigate('/dashboard');
         }
-    }, [isLoading, isAuthenticated, user, router]);
+    }, [isLoading, isAuthenticated, user, navigate]);
 
     // Load broker profile and ships
     useEffect(() => {
@@ -388,7 +386,7 @@ export default function ShipPortfolio() {
                                                             <Button
                                                                 variant="ghost"
                                                                 size="sm"
-                                                                onClick={() => router.push(`/dashboard/broker/ships/${ship.id}`)}
+                                                                onClick={() => navigate(`/dashboard/broker/ships/${ship.id}`)}
                                                                 className="text-green-600 hover:text-green-700 hover:bg-green-50 border border-green-200"
                                                             >
                                                                 <Eye className="h-4 w-4 mr-2" />
@@ -397,7 +395,7 @@ export default function ShipPortfolio() {
                                                             <Button
                                                                 variant="ghost"
                                                                 size="sm"
-                                                                onClick={() => router.push(`/dashboard/broker/ships/${ship.id}/edit`)}
+                                                                onClick={() => navigate(`/dashboard/broker/ships/${ship.id}/edit`)}
                                                                 className="text-blue-600 hover:text-blue-700 hover:bg-blue-50 border border-blue-200"
                                                             >
                                                                 <Edit className="h-4 w-4 mr-2" />
@@ -502,7 +500,7 @@ export default function ShipPortfolio() {
                                                 <Button
                                                     variant="ghost"
                                                     size="sm"
-                                                    onClick={() => router.push(`/dashboard/broker/ships/${ship.id}`)}
+                                                    onClick={() => navigate(`/dashboard/broker/ships/${ship.id}`)}
                                                     className="flex-1 text-green-600 hover:text-green-700 hover:bg-green-50 border border-green-200"
                                                 >
                                                     <Eye className="h-4 w-4 mr-2" />
@@ -511,7 +509,7 @@ export default function ShipPortfolio() {
                                                 <Button
                                                     variant="ghost"
                                                     size="sm"
-                                                    onClick={() => router.push(`/dashboard/broker/ships/${ship.id}/edit`)}
+                                                    onClick={() => navigate(`/dashboard/broker/ships/${ship.id}/edit`)}
                                                     className="flex-1 text-blue-600 hover:text-blue-700 hover:bg-blue-50 border border-blue-200"
                                                 >
                                                     <Edit className="h-4 w-4 mr-2" />

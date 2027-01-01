@@ -1,7 +1,5 @@
-'use client';
-
 import { useState, useEffect } from 'react';
-import { useParams, useRouter } from 'next/navigation';
+import { useParams, useNavigate } from 'react-router';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
@@ -55,7 +53,7 @@ type Vehicle = {
 
 export default function CarrierProfilePage() {
     const params = useParams();
-    const router = useRouter();
+    const navigate = useNavigate();
     const { toast } = useToast();
     const [profile, setProfile] = useState<CarrierProfile | null>(null);
     const [reviews, setReviews] = useState<Review[]>([]);
@@ -130,7 +128,7 @@ export default function CarrierProfilePage() {
                         <p className="text-muted-foreground text-center mb-4">
                             Aradığınız taşıyıcı profili bulunamadı.
                         </p>
-                        <Button onClick={() => router.back()}>
+                        <Button onClick={() => navigate(-1)}>
                             <ArrowLeft className="h-4 w-4 mr-2" />
                             Geri Dön
                         </Button>
@@ -164,7 +162,7 @@ export default function CarrierProfilePage() {
                 <Button
                     variant="outline"
                     size="sm"
-                    onClick={() => router.back()}
+                    onClick={() => navigate(-1)}
                 >
                     <ArrowLeft className="h-4 w-4 mr-2" />
                     Geri

@@ -1,7 +1,5 @@
-"use client"
-
 import { useEffect, useState } from 'react';
-import { useRouter } from 'next/navigation';
+import { useNavigate } from 'react-router';
 import { useAuth } from "@/context/AuthContext";
 import ProtectedRoute from "@/components/auth/ProtectedRoute";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -17,16 +15,16 @@ import MessagesTab from "./MessagesTab";
 
 export default function AdminDashboard() {
     const { user, isAuthenticated, isLoading } = useAuth();
-    const router = useRouter();
+    const navigate = useNavigate();
     const { t } = useLanguage();
     const [stats, setStats] = useState<AdminDashboardStats | null>(null);
     const [loadingStats, setLoadingStats] = useState(true);
 
     useEffect(() => {
         if (!isLoading && (!isAuthenticated || user?.role !== 'ADMIN')) {
-            router.push('/dashboard');
+            navigate('/dashboard');
         }
-    }, [isLoading, isAuthenticated, user, router]);
+    }, [isLoading, isAuthenticated, user, navigate]);
 
     useEffect(() => {
         const fetchStats = async () => {

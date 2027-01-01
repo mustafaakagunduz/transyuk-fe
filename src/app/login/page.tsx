@@ -1,41 +1,35 @@
 // src/app/login/page.tsx
-"use client"
-
 import { useEffect, Suspense } from "react"
 import { Leaf, Menu } from "lucide-react"
-import Link from "next/link"
-import Image from "next/image"
+import { Link, useNavigate, useSearchParams } from 'react-router';
 import AuthForms from "./AuthForms"
 import LanguageSwitcher from "@/components/homepage/LanguageSwitcher"
 import { useLanguage } from "@/context/LanguageContext"
 import { useAuth } from "@/context/AuthContext"
-import { useRouter, useSearchParams } from "next/navigation"
 
 const LoginContent = () => {
     const { t } = useLanguage()
     const { isAuthenticated, user, isLoading } = useAuth()
-    const router = useRouter()
-    const searchParams = useSearchParams()
+    const navigate = useNavigate();
+    const [searchParams] = useSearchParams();
     const roleParam = searchParams.get('role') as 'SENDER' | 'CARRIER' | 'BROKER' | null
 
     // Redirect if already logged in - sadece user varsa ve loading bittiyse
     useEffect(() => {
         if (!isLoading && isAuthenticated && user) {
-            router.push("/dashboard")
+            navigate("/dashboard")
         }
-    }, [isAuthenticated, user, isLoading, router])
+    }, [isAuthenticated, user, isLoading, navigate])
 
     return (
         <div className="min-h-screen flex flex-col relative">
             {/* Background Image */}
             <div className="fixed inset-0 z-0">
-                <Image
+                <img
                     src="/assets/images/eco-trans.webp"
                     alt="Ekolojik taşımacılık - Otoyolda kamyonlar"
-                    fill
-                    className="object-cover object-center"
-                    priority
-                    quality={90}
+                    className="absolute inset-0 h-full w-full object-cover object-center"
+                    fetchPriority="high"
                 />
                 <div className="absolute inset-0 bg-black/40" />
                 <div className="absolute inset-0 bg-gradient-to-r from-black/60 via-black/30 to-transparent" />
@@ -45,8 +39,8 @@ const LoginContent = () => {
             {/* Header - Same as main page */}
             <header className="sticky top-0 z-40 w-full bg-transparent">
                 <div className="flex h-16 items-center justify-between px-3 sm:px-4 w-full">
-                    <Link href="/" className="flex items-center gap-2 text-white hover:opacity-80 transition-opacity">
-                        <Image
+                    <Link to="/" className="flex items-center gap-2 text-white hover:opacity-80 transition-opacity">
+                        <img
                             src="/assets/images/transyuk-aka.png"
                             alt="TRANSYÜK Logo"
                             width={120}
@@ -55,19 +49,19 @@ const LoginContent = () => {
                         />
                     </Link>
                     <nav className="hidden lg:flex gap-6">
-                        <Link href="/#hero" className="text-base font-semibold transition-colors text-white hover:text-green-400">
+                        <Link to="/#hero" className="text-base font-semibold transition-colors text-white hover:text-green-400">
                             Ana Sayfa
                         </Link>
-                        <Link href="/#about" className="text-base font-semibold transition-colors text-white hover:text-green-400">
+                        <Link to="/#about" className="text-base font-semibold transition-colors text-white hover:text-green-400">
                             Hakkımızda
                         </Link>
-                        <Link href="/#services" className="text-base font-semibold transition-colors text-white hover:text-green-400">
+                        <Link to="/#services" className="text-base font-semibold transition-colors text-white hover:text-green-400">
                             Hizmetlerimiz
                         </Link>
-                        <Link href="/#contact" className="text-base font-semibold transition-colors text-white hover:text-green-400">
+                        <Link to="/#contact" className="text-base font-semibold transition-colors text-white hover:text-green-400">
                             İletişim
                         </Link>
-                        <Link href="/#blog" className="text-base font-semibold transition-colors text-white hover:text-green-400">
+                        <Link to="/#blog" className="text-base font-semibold transition-colors text-white hover:text-green-400">
                             Blog
                         </Link>
                     </nav>

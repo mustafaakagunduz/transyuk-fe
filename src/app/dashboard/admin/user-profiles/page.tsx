@@ -1,5 +1,3 @@
-"use client"
-
 import { useEffect, useState } from 'react';
 import ProtectedRoute from "@/components/auth/ProtectedRoute";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";

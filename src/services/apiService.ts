@@ -34,7 +34,7 @@ const apiService = {
             const response = await axiosInstance.post<ApiResponse<T>>(endpoint, data);
             return response.data.data;
         } catch (error) {
-            if (process.env.NODE_ENV === 'development') {
+            if (import.meta.env.DEV) {
                 console.error(`POST ${endpoint} isteği başarısız:`, error);
             }
             throw error;

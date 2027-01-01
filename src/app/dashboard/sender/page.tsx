@@ -1,7 +1,5 @@
-"use client"
-
 import { useEffect, useState } from 'react';
-import { useRouter } from 'next/navigation';
+import { useNavigate } from 'react-router';
 import { useAuth } from "@/context/AuthContext";
 import ProtectedRoute from "@/components/auth/ProtectedRoute";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -30,7 +28,7 @@ import loadService, { Load, LoadWithOffers, SenderStatisticsDto } from "@/servic
 
 export default function SenderDashboard() {
     const { user, isAuthenticated, isLoading: authLoading } = useAuth();
-    const router = useRouter();
+    const navigate = useNavigate();
     const { t } = useLanguage();
     const [currentTime, setCurrentTime] = useState(new Date());
 
@@ -52,9 +50,9 @@ export default function SenderDashboard() {
     // Giriş yapmamış veya sender olmayan kullanıcıları yönlendir
     useEffect(() => {
         if (!authLoading && (!isAuthenticated || user?.role !== 'SENDER')) {
-            router.push('/dashboard');
+            navigate('/dashboard');
         }
-    }, [authLoading, isAuthenticated, user, router]);
+    }, [authLoading, isAuthenticated, user, navigate]);
 
     // Fetch real data from backend
     useEffect(() => {
@@ -190,7 +188,7 @@ export default function SenderDashboard() {
                                     </div>
                                     <Button
                                         className="bg-gradient-to-r from-blue-600 to-green-600 hover:from-blue-700 hover:to-green-700 text-white shadow-lg"
-                                        onClick={() => router.push('/dashboard/sender/loads/new-load')}
+                                        onClick={() => navigate('/dashboard/sender/loads/new-load')}
                                     >
                                         <PlusCircle className="h-4 w-4 mr-2" />
                                         {t("senderPage.createNewLoad")}
@@ -208,7 +206,7 @@ export default function SenderDashboard() {
                                 </div>
                                 <Button
                                     className="w-full bg-gradient-to-r from-blue-600 to-green-600 hover:from-blue-700 hover:to-green-700 text-white shadow-lg h-12"
-                                    onClick={() => router.push('/dashboard/sender/loads/new-load')}
+                                    onClick={() => navigate('/dashboard/sender/loads/new-load')}
                                 >
                                     <PlusCircle className="h-4 w-4 mr-2" />
                                     {t("senderPage.createNewLoad")}
@@ -220,7 +218,7 @@ export default function SenderDashboard() {
                         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 mb-6 md:mb-8">
                             <Card
                                 className="shadow-lg border-l-4 border-l-blue-500 bg-gradient-to-r from-blue-50 to-white cursor-pointer hover:shadow-xl transition-shadow"
-                                onClick={() => router.push('/dashboard/sender/loads')}
+                                onClick={() => navigate('/dashboard/sender/loads')}
                             >
                                 <CardContent className="p-6">
                                     <div className="flex items-center justify-between">
@@ -243,7 +241,7 @@ export default function SenderDashboard() {
 
                             <Card
                                 className="shadow-lg border-l-4 border-l-green-500 bg-gradient-to-r from-green-50 to-white cursor-pointer hover:shadow-xl transition-shadow"
-                                onClick={() => router.push('/dashboard/sender/sender-completed-deliveries')}
+                                onClick={() => navigate('/dashboard/sender/sender-completed-deliveries')}
                             >
                                 <CardContent className="p-6">
                                     <div className="flex items-center justify-between">
@@ -266,7 +264,7 @@ export default function SenderDashboard() {
 
                             <Card
                                 className="shadow-lg border-l-4 border-l-purple-500 bg-gradient-to-r from-purple-50 to-white cursor-pointer hover:shadow-xl transition-shadow"
-                                onClick={() => router.push('/dashboard/sender/loads?tab=PENDING')}
+                                onClick={() => navigate('/dashboard/sender/loads?tab=PENDING')}
                             >
                                 <CardContent className="p-6">
                                     <div className="flex items-center justify-between">
@@ -289,7 +287,7 @@ export default function SenderDashboard() {
 
                             <Card
                                 className="shadow-lg border-l-4 border-l-amber-500 bg-gradient-to-r from-amber-50 to-white cursor-pointer hover:shadow-xl transition-shadow"
-                                onClick={() => router.push('/dashboard/sender/offers')}
+                                onClick={() => navigate('/dashboard/sender/offers')}
                             >
                                 <CardContent className="p-6">
                                     <div className="flex items-center justify-between">
@@ -432,7 +430,7 @@ export default function SenderDashboard() {
                         {/* Success Story Footer */}
                         <div
                             className="mt-8 p-6 bg-gradient-to-r from-blue-600 to-green-600 rounded-lg text-white cursor-pointer hover:shadow-2xl transition-all duration-300 transform hover:scale-[1.02]"
-                            onClick={() => router.push('/dashboard/sender/data-as-service')}
+                            onClick={() => navigate('/dashboard/sender/data-as-service')}
                         >
                             <div className="flex items-center justify-between">
                                 <div>

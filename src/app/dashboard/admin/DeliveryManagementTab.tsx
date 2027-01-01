@@ -1,5 +1,3 @@
-"use client"
-
 import { useState, useEffect } from 'react';
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
@@ -37,13 +35,13 @@ import {
 import adminService, { DeliveryManagement } from "@/services/adminService";
 import { useToast } from "@/hooks/use-toast";
 import { useLanguage } from "@/context/LanguageContext";
-import { useRouter } from 'next/navigation';
+import { useNavigate } from 'react-router';
 import { formatDate, formatDateTime, formatTime } from '@/utils/dateUtils';
 
 export default function DeliveryManagementTab() {
     const { toast } = useToast();
     const { t } = useLanguage();
-    const router = useRouter();
+    const navigate = useNavigate();
     const [activeDeliveries, setActiveDeliveries] = useState<DeliveryManagement[]>([]);
     const [completedDeliveries, setCompletedDeliveries] = useState<DeliveryManagement[]>([]);
     const [loading, setLoading] = useState(true);
@@ -148,7 +146,7 @@ export default function DeliveryManagementTab() {
 
     const handleSendMessage = (loadId: string, otherUserId: string) => {
         // Mesajlaşma sayfasına yönlendir - query parametresi otherUserId olmalı
-        router.push(`/dashboard/messages/load/${loadId}?otherUserId=${otherUserId}`);
+        navigate(`/dashboard/messages/load/${loadId}?otherUserId=${otherUserId}`);
     };
 
     const renderDeliveryTable = (deliveries: DeliveryManagement[], isActive: boolean) => {

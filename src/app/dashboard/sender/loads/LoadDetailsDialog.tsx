@@ -1,6 +1,4 @@
 // src/app/dashboard/sender/loads/LoadDetailsDialog.tsx
-"use client"
-
 import {
     Dialog,
     DialogContent,

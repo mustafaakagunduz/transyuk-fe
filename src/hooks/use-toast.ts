@@ -1,5 +1,3 @@
-"use client"
-
 import { toast as reactToastify } from 'react-toastify';
 
 interface ToastProps {

@@ -1,7 +1,5 @@
-"use client"
-
 import { useState, Suspense } from 'react'
-import { useRouter, useSearchParams } from 'next/navigation'
+import { useNavigate, useSearchParams } from 'react-router';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Label } from "@/components/ui/label"
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group"
@@ -14,8 +12,8 @@ import { useAuth } from "@/context/AuthContext"
 import { setCookie } from '@/lib/cookieUtils'
 
 function SelectRoleContent() {
-    const router = useRouter()
-    const searchParams = useSearchParams()
+    const navigate = useNavigate();
+    const [searchParams] = useSearchParams();
     const { t } = useLanguage()
     const { toast } = useToast()
     const { setUser } = useAuth()
@@ -57,7 +55,7 @@ function SelectRoleContent() {
                     description: "Oturum bilgileri bulunamadı. Lütfen tekrar giriş yapın.",
                     variant: "destructive"
                 })
-                router.push('/login')
+                navigate('/login')
                 return
             }
 

@@ -1,5 +1,3 @@
-'use client';
-
 import { useState, useEffect } from 'react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
@@ -10,14 +8,14 @@ import { useAppDispatch, useAppSelector } from '@/hooks/redux'
 import { fetchAcceptedLoads, fetchRejectedOffers, fetchPendingOffers } from '@/store/slices/offersSlice'
 import {updateLoadCount} from "@/store/slices/notificationsSlice";
 import { Button } from '@/components/ui/button';
-import { useRouter } from 'next/navigation';
+import { useNavigate } from 'react-router';
 import { formatDate, formatDateTime, formatTime } from '@/utils/dateUtils';
 
 
 export default function MyLoadsPageContent() {
 
     const dispatch = useAppDispatch()
-    const router = useRouter()
+    const navigate = useNavigate();
     const {
         acceptedLoads,
         acceptedLoadsLoading,
@@ -40,7 +38,7 @@ export default function MyLoadsPageContent() {
             return;
         }
 
-        router.push(`/dashboard/messages/load/${loadId}?otherUserId=${senderUserId}`);
+        navigate(`/dashboard/messages/load/${loadId}?otherUserId=${senderUserId}`);
     };
 
     useEffect(() => {

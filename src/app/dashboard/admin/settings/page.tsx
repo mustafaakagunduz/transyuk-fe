@@ -1,7 +1,5 @@
-"use client"
-
 import { useState, useEffect } from 'react';
-import { useRouter } from 'next/navigation';
+import { useNavigate } from 'react-router';
 import { useAuth } from "@/context/AuthContext";
 import ProtectedRoute from "@/components/auth/ProtectedRoute";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -56,7 +54,7 @@ import { useLanguage } from "@/context/LanguageContext";
 
 export default function AdminSettingsPage() {
     const { user, isAuthenticated, isLoading: authLoading } = useAuth();
-    const router = useRouter();
+    const navigate = useNavigate();
     const { toast } = useToast();
     const { t } = useLanguage();
 
@@ -112,9 +110,9 @@ export default function AdminSettingsPage() {
 
     useEffect(() => {
         if (!authLoading && (!isAuthenticated || user?.role !== 'ADMIN')) {
-            router.push('/dashboard');
+            navigate('/dashboard');
         }
-    }, [authLoading, isAuthenticated, user, router]);
+    }, [authLoading, isAuthenticated, user, navigate]);
 
     const handleSaveSettings = async () => {
         setLoading(true);
@@ -173,7 +171,7 @@ export default function AdminSettingsPage() {
                             <Button
                                 variant="ghost"
                                 size="sm"
-                                onClick={() => router.push('/dashboard/admin')}
+                                onClick={() => navigate('/dashboard/admin')}
                             >
                                 <ArrowLeft className="h-4 w-4 mr-2" />
                                 Back to Dashboard

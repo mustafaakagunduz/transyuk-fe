@@ -1,6 +1,4 @@
 // src/components/dashboard/sender/SenderProfilePage.tsx
-"use client"
-
 import { useState, useEffect, useCallback } from 'react';
 import { useAuth } from "@/context/AuthContext";
 import { formatDate, formatDateTime, formatTime } from '@/utils/dateUtils';

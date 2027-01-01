@@ -1,7 +1,5 @@
-"use client"
-
 import { useEffect, useState } from 'react';
-import { useRouter, useParams } from 'next/navigation';
+import { useNavigate, useParams } from 'react-router';
 import { useAuth } from "@/context/AuthContext";
 import ProtectedRoute from "@/components/auth/ProtectedRoute";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -19,7 +17,7 @@ import {
 import shipService, { Ship as ShipType, ShipUpdateRequest } from '@/services/shipService';
 
 export default function EditShip() {
-    const router = useRouter();
+    const navigate = useNavigate();
     const params = useParams();
     const shipId = params?.id as string;
 
@@ -92,7 +90,7 @@ export default function EditShip() {
             await shipService.updateShip(shipId, updateData);
 
             // Başarılı güncelleme sonrası detay sayfasına yönlendir
-            router.push(`/dashboard/broker/ships/${shipId}`);
+            navigate(`/dashboard/broker/ships/${shipId}`);
         } catch (err: any) {
             console.error('Ship update error:', err);
             setError(err.message || 'Gemi güncellenirken bir hata oluştu');
@@ -128,7 +126,7 @@ export default function EditShip() {
                             </div>
                             <Button
                                 variant="outline"
-                                onClick={() => router.push('/dashboard/broker/ship-portfolio')}
+                                onClick={() => navigate('/dashboard/broker/ship-portfolio')}
                                 className="mt-4"
                             >
                                 <ArrowLeft className="h-4 w-4 mr-2" />
@@ -149,7 +147,7 @@ export default function EditShip() {
                     <Button
                         variant="outline"
                         size="icon"
-                        onClick={() => router.push(`/dashboard/broker/ships/${shipId}`)}
+                        onClick={() => navigate(`/dashboard/broker/ships/${shipId}`)}
                     >
                         <ArrowLeft className="h-4 w-4" />
                     </Button>
@@ -269,7 +267,7 @@ export default function EditShip() {
                         <div className="flex gap-2 pt-4">
                             <Button
                                 variant="outline"
-                                onClick={() => router.push(`/dashboard/broker/ships/${shipId}`)}
+                                onClick={() => navigate(`/dashboard/broker/ships/${shipId}`)}
                                 disabled={saving}
                                 className="flex-1"
                             >

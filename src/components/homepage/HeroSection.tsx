@@ -1,7 +1,7 @@
 import { motion } from "framer-motion"
 import { CheckCircle, Leaf, Recycle, TruckIcon, Users, Building2, Handshake } from "lucide-react"
 import { Button } from "@/components/ui/button"
-import Link from "next/link"
+import { Link } from 'react-router';
 import { useLanguage } from "@/context/LanguageContext"
 
 const HeroSection = () => {
@@ -87,7 +87,7 @@ const HeroSection = () => {
                             >
                                 <div className="flex flex-col gap-3 sm:gap-4">
                                     {/* İlk buton - Get Service */}
-                                    <Link href="/login?role=SENDER">
+                                    <Link to="/login?role=SENDER">
                                         <motion.div
                                             whileHover={{ scale: 1.05 }}
                                             whileTap={{ scale: 0.95 }}
@@ -105,7 +105,7 @@ const HeroSection = () => {
 
                                     {/* İkinci ve üçüncü butonlar - yan yana */}
                                     <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
-                                        <Link href="/login?role=CARRIER" className="flex-1">
+                                        <Link to="/login?role=CARRIER" className="flex-1">
                                             <motion.div
                                                 whileHover={{ scale: 1.05 }}
                                                 whileTap={{ scale: 0.95 }}
@@ -121,7 +121,7 @@ const HeroSection = () => {
                                             </motion.div>
                                         </Link>
 
-                                        <Link href="/login?role=BROKER" className="flex-1">
+                                        <Link to="/login?role=BROKER" className="flex-1">
                                             <motion.div
                                                 whileHover={{ scale: 1.05 }}
                                                 whileTap={{ scale: 0.95 }}

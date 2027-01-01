@@ -4,7 +4,7 @@ import { setCookie, clearAllAuthCookies } from './cookieUtils';
 
 const getBaseURL = () => {
     // Production check - domain ile kontrol ekle
-    if (process.env.NEXT_PUBLIC_APP_ENV === 'production' ||
+    if (import.meta.env.VITE_APP_ENV === 'production' ||
         typeof window !== 'undefined' &&
         (window.location.hostname === 'transyuk.com' ||
             window.location.hostname === 'www.transyuk.com' ||
@@ -14,13 +14,13 @@ const getBaseURL = () => {
     }
 
     // Development için
-    return process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8080/api/v1';
+    return import.meta.env.VITE_API_URL || 'http://localhost:8080/api/v1';
 };
 
 const baseURL = getBaseURL();
 
 // Timeout değerini environment'dan al (dosya yükleme için daha uzun)
-const timeout = parseInt(process.env.NEXT_PUBLIC_API_TIMEOUT || '60000');
+const timeout = parseInt(import.meta.env.VITE_API_TIMEOUT || '60000');
 
 const axiosInstance = axios.create({
     baseURL,
@@ -31,7 +31,7 @@ const axiosInstance = axios.create({
 });
 
 // Development'da console log
-if (process.env.NEXT_PUBLIC_APP_ENV === 'development') {
+if (import.meta.env.VITE_APP_ENV === 'development') {
     console.log('🔗 API Base URL:', baseURL);
     console.log('⏱️ API Timeout:', timeout);
 }
@@ -40,7 +40,7 @@ if (process.env.NEXT_PUBLIC_APP_ENV === 'development') {
 axiosInstance.interceptors.request.use(
     (config) => {
         // Development'da istekleri logla
-        if (process.env.NEXT_PUBLIC_APP_ENV === 'development' && process.env.NEXT_PUBLIC_ENABLE_DEBUG === 'true') {
+        if (import.meta.env.VITE_APP_ENV === 'development' && import.meta.env.VITE_ENABLE_DEBUG === 'true') {
             console.log(`🚀 API Request: ${config.method?.toUpperCase()} ${config.url}`);
         }
 
@@ -54,7 +54,7 @@ axiosInstance.interceptors.request.use(
         return config;
     },
     (error) => {
-        if (process.env.NEXT_PUBLIC_APP_ENV === 'development') {
+        if (import.meta.env.VITE_APP_ENV === 'development') {
             console.error('❌ Request Error:', error);
         }
         return Promise.reject(error);
@@ -65,7 +65,7 @@ axiosInstance.interceptors.request.use(
 axiosInstance.interceptors.response.use(
     (response) => {
         // Development'da başarılı yanıtları logla
-        if (process.env.NEXT_PUBLIC_APP_ENV === 'development' && process.env.NEXT_PUBLIC_ENABLE_DEBUG === 'true') {
+        if (import.meta.env.VITE_APP_ENV === 'development' && import.meta.env.VITE_ENABLE_DEBUG === 'true') {
             console.log(`✅ API Response: ${response.status} ${response.config.method?.toUpperCase()} ${response.config.url}`);
         }
         return response;
@@ -74,7 +74,7 @@ axiosInstance.interceptors.response.use(
         const originalRequest = error.config;
 
         // Development'da hataları logla
-        if (process.env.NEXT_PUBLIC_APP_ENV === 'development') {
+        if (import.meta.env.VITE_APP_ENV === 'development') {
             console.error(`❌ API Error: ${error.response?.status} ${originalRequest?.method?.toUpperCase()} ${originalRequest?.url}`);
         }
 

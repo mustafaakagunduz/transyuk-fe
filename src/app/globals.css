@@ -2,6 +2,12 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* next/font/google yerine @fontsource-variable paketleri (src/main.tsx) */
+:root {
+  --font-geist-sans: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-geist-mono: "Geist Mono Variable", ui-monospace, monospace;
+}
+
 
 @theme inline {
   --color-background: var(--background);

@@ -1,13 +1,11 @@
-"use client"
-
 import { useEffect, useState } from 'react';
-import { useRouter } from 'next/navigation';
+import { useNavigate } from 'react-router';
 import { useAuth } from '@/context/AuthContext';
 import { Loader2 } from 'lucide-react';
 import adminService from '@/services/adminService';
 
 export default function AdminContactPage() {
-    const router = useRouter();
+    const navigate = useNavigate();
     const { user } = useAuth();
     const [loading, setLoading] = useState(true);
 
@@ -23,11 +21,11 @@ export default function AdminContactPage() {
 
                 if (adminId) {
                     // Özel bir "admin-support" load ID ile admin mesajlaşmasına yönlendir
-                    router.replace(`/dashboard/messages/load/admin-support?otherUserId=${adminId}`);
+                    navigate(`/dashboard/messages/load/admin-support?otherUserId=${adminId}`, { replace: true });
                 } else {
                     console.error('Admin kullanıcı bulunamadı');
                     alert('Sistem yöneticisi bulunamadı. Lütfen daha sonra tekrar deneyin.');
-                    router.replace('/dashboard/messages');
+                    navigate('/dashboard/messages', { replace: true });
                 }
             } catch (error: any) {
                 console.error('Admin bulma hatası:', error);
@@ -40,14 +38,14 @@ export default function AdminContactPage() {
                     'Backend\'de /api/v1/public/system-admin-id endpoint\'i bulunamadı.\n' +
                     'Lütfen backend geliştiricisine başvurun.'
                 );
-                router.replace('/dashboard/messages');
+                navigate('/dashboard/messages', { replace: true });
             } finally {
                 setLoading(false);
             }
         };
 
         findAdminAndRedirect();
-    }, [user, router]);
+    }, [user, navigate]);
 
     return (
         <div className="flex items-center justify-center min-h-screen">

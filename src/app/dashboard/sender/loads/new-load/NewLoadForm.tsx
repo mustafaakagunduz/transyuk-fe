@@ -1,8 +1,6 @@
 // src/app/dashboard/sender/loads/new-load/NewLoadForm.tsx
-"use client"
-
 import { useState, useEffect } from 'react';
-import { useRouter } from 'next/navigation';
+import { useNavigate } from 'react-router';
 import { useForm } from 'react-hook-form';
 import { useAuth } from "@/context/AuthContext";
 import { useLanguage } from "@/context/LanguageContext";
@@ -54,7 +52,7 @@ type FormData = {
 };
 
 export default function NewLoadForm() {
-    const router = useRouter();
+    const navigate = useNavigate();
     const { user } = useAuth();
     const { t } = useLanguage();
     const dispatch = useAppDispatch();
@@ -230,7 +228,7 @@ export default function NewLoadForm() {
 
             // Redirect after success
             setTimeout(() => {
-                router.push('/dashboard/sender/loads');
+                navigate('/dashboard/sender/loads');
             }, 1000);
 
         } catch (error: any) {
@@ -259,7 +257,7 @@ export default function NewLoadForm() {
     };
     // Handle back navigation
     const handleBack = () => {
-        router.push('/dashboard/sender/loads');
+        navigate('/dashboard/sender/loads');
     };
 
     if (isLoadingData) {

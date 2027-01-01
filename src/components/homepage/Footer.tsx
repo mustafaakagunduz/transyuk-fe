@@ -1,4 +1,4 @@
-import Link from "next/link"
+import { Link } from 'react-router';
 import { Leaf, Globe } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { useLanguage } from "@/context/LanguageContext"
@@ -37,18 +37,18 @@ const Footer = () => {
                     <div className="space-y-4">
                         <h3 className="text-lg font-bold">{t("footer.quickLinks")}</h3>
                         <ul className="space-y-2">
-                            <li><Link href="#hero" className="text-sm hover:text-green-600 transition-colors">{t("navbar.home")}</Link></li>
-                            <li><Link href="#about" className="text-sm hover:text-green-600 transition-colors">{t("navbar.about")}</Link></li>
-                            <li><Link href="#services" className="text-sm hover:text-green-600 transition-colors">{t("navbar.services")}</Link></li>
-                            <li><Link href="#contact" className="text-sm hover:text-green-600 transition-colors">{t("navbar.contact")}</Link></li>
+                            <li><Link to="#hero" className="text-sm hover:text-green-600 transition-colors">{t("navbar.home")}</Link></li>
+                            <li><Link to="#about" className="text-sm hover:text-green-600 transition-colors">{t("navbar.about")}</Link></li>
+                            <li><Link to="#services" className="text-sm hover:text-green-600 transition-colors">{t("navbar.services")}</Link></li>
+                            <li><Link to="#contact" className="text-sm hover:text-green-600 transition-colors">{t("navbar.contact")}</Link></li>
                         </ul>
                     </div>
 
                     <div className="space-y-4">
                         <h3 className="text-lg font-bold">{t("footer.services")}</h3>
                         <ul className="space-y-2">
-                            <li><Link href="#" className="text-sm hover:text-green-600 transition-colors">{t("services.items.0.title")}</Link></li>
-                            <li><Link href="#" className="text-sm hover:text-green-600 transition-colors">{t("services.items.1.title")}</Link></li>
+                            <li><Link to="#" className="text-sm hover:text-green-600 transition-colors">{t("services.items.0.title")}</Link></li>
+                            <li><Link to="#" className="text-sm hover:text-green-600 transition-colors">{t("services.items.1.title")}</Link></li>
                         </ul>
                     </div>
                 </div>
@@ -58,9 +58,9 @@ const Footer = () => {
                         &copy; {new Date().getFullYear()} Transyük. {t("footer.copyright")}
                     </p>
                     <div className="flex gap-4">
-                        <Link href="#" className="text-xs hover:text-green-600 transition-colors">{t("footer.privacyPolicy")}</Link>
-                        <Link href="#" className="text-xs hover:text-green-600 transition-colors">{t("footer.termsOfUse")}</Link>
-                        <Link href="#" className="text-xs hover:text-green-600 transition-colors">{t("footer.pdpl")}</Link>
+                        <Link to="#" className="text-xs hover:text-green-600 transition-colors">{t("footer.privacyPolicy")}</Link>
+                        <Link to="#" className="text-xs hover:text-green-600 transition-colors">{t("footer.termsOfUse")}</Link>
+                        <Link to="#" className="text-xs hover:text-green-600 transition-colors">{t("footer.pdpl")}</Link>
                     </div>
                 </div>
             </div>

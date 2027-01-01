@@ -1,6 +1,4 @@
 // src/app/dashboard/sender/loads/LoadCard.tsx
-"use client"
-
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Calendar, MapPin, Weight, Shield, Leaf, Truck, Ship } from "lucide-react";

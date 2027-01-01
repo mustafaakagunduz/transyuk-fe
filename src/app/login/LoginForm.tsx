@@ -1,6 +1,4 @@
 // src/app/login/LoginForm.tsx
-"use client"
-
 import React from "react"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
@@ -107,7 +105,7 @@ const LoginForm = ({
             <button
                 type="button"
                 onClick={() => {
-                    const backendUrl = process.env.NEXT_PUBLIC_BACKEND_URL || 'http://localhost:8080'
+                    const backendUrl = import.meta.env.VITE_BACKEND_URL || 'http://localhost:8080'
                     window.location.href = `${backendUrl}/oauth2/authorization/google`
                 }}
                 disabled={isLoading}

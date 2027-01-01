@@ -1,6 +1,4 @@
 // src/app/dashboard/carrier/vehicles/CarrierVehiclesPage.tsx
-"use client"
-
 import { useState, useEffect } from 'react';
 import { useAuth } from "@/context/AuthContext";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from "@/components/ui/dialog";

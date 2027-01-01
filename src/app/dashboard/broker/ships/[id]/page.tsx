@@ -1,7 +1,5 @@
-"use client"
-
 import { useEffect, useState } from 'react';
-import { useRouter, useParams } from 'next/navigation';
+import { useNavigate, useParams } from 'react-router';
 import { useAuth } from "@/context/AuthContext";
 import ProtectedRoute from "@/components/auth/ProtectedRoute";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -31,7 +29,7 @@ import shipService, { Ship as ShipType } from '@/services/shipService';
 
 export default function ShipDetail() {
     const { user } = useAuth();
-    const router = useRouter();
+    const navigate = useNavigate();
     const params = useParams();
     const shipId = params?.id as string;
 
@@ -85,7 +83,7 @@ export default function ShipDetail() {
                             </div>
                             <Button
                                 variant="outline"
-                                onClick={() => router.push('/dashboard/broker/ship-portfolio')}
+                                onClick={() => navigate('/dashboard/broker/ship-portfolio')}
                                 className="mt-4"
                             >
                                 <ArrowLeft className="h-4 w-4 mr-2" />
@@ -107,7 +105,7 @@ export default function ShipDetail() {
                         <Button
                             variant="outline"
                             size="icon"
-                            onClick={() => router.push('/dashboard/broker/ship-portfolio')}
+                            onClick={() => navigate('/dashboard/broker/ship-portfolio')}
                         >
                             <ArrowLeft className="h-4 w-4" />
                         </Button>
@@ -122,7 +120,7 @@ export default function ShipDetail() {
 
                     <Button
                         className="bg-blue-600 hover:bg-blue-700"
-                        onClick={() => router.push(`/dashboard/broker/ships/${shipId}/edit`)}
+                        onClick={() => navigate(`/dashboard/broker/ships/${shipId}/edit`)}
                     >
                         <Edit className="h-4 w-4 mr-2" />
                         Düzenle

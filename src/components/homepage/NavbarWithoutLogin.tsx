@@ -1,12 +1,9 @@
-"use client"
-
 import { useEffect, useState } from "react"
-import Link from "next/link"
+import { Link } from 'react-router';
 import { Leaf, Menu, X } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import LanguageSwitcher from "./LanguageSwitcher"
 import { useLanguage } from "@/context/LanguageContext"
-import Image from 'next/image'
 const NavbarWithoutLogin = () => {
     const [isScrolled, setIsScrolled] = useState<boolean>(false)
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState<boolean>(false)
@@ -31,7 +28,7 @@ const NavbarWithoutLogin = () => {
         >
             <div className="flex h-16 items-center justify-between px-3 sm:px-4 w-full">
                 <div className={`flex items-center gap-2 ${isScrolled ? 'text-gray-900' : 'text-white'}`}>
-                    <Image
+                    <img
                         src="/assets/images/transyuk.png"
                         alt="TRANSYÜK Logo"
                         width={120}
@@ -40,28 +37,28 @@ const NavbarWithoutLogin = () => {
                     />
                 </div>
                 <nav className="hidden lg:flex gap-6">
-                    <Link href="#hero" className={`text-base font-semibold transition-colors ${
+                    <Link to="#hero" className={`text-base font-semibold transition-colors ${
                         isScrolled
                             ? 'text-gray-700 hover:text-green-600'
                             : 'text-white hover:text-green-400'
                     }`}>
                         {t("navbar.home")}
                     </Link>
-                    <Link href="#about" className={`text-base font-semibold transition-colors ${
+                    <Link to="#about" className={`text-base font-semibold transition-colors ${
                         isScrolled
                             ? 'text-gray-700 hover:text-green-600'
                             : 'text-white hover:text-green-400'
                     }`}>
                         {t("navbar.about")}
                     </Link>
-                    <Link href="#services" className={`text-base font-semibold transition-colors ${
+                    <Link to="#services" className={`text-base font-semibold transition-colors ${
                         isScrolled
                             ? 'text-gray-700 hover:text-green-600'
                             : 'text-white hover:text-green-400'
                     }`}>
                         {t("navbar.services")}
                     </Link>
-                    <Link href="#contact" className={`text-base font-semibold transition-colors ${
+                    <Link to="#contact" className={`text-base font-semibold transition-colors ${
                         isScrolled
                             ? 'text-gray-700 hover:text-green-600'
                             : 'text-white hover:text-green-400'
@@ -72,7 +69,7 @@ const NavbarWithoutLogin = () => {
                 <div className="flex items-center gap-2">
                     <div className="hidden lg:flex items-center gap-2">
                         <LanguageSwitcher />
-                        <Link href="/login">
+                        <Link to="/login">
                             <Button className="bg-green-600 hover:bg-green-700">
                                 {t("navbar.login")}
                             </Button>
@@ -102,7 +99,7 @@ const NavbarWithoutLogin = () => {
                 }`}>
                     <div className="px-3 py-4 space-y-3">
                         <Link 
-                            href="#hero" 
+                            to="#hero" 
                             className={`block text-base font-semibold transition-colors ${
                                 isScrolled
                                     ? 'text-gray-700 hover:text-green-600'
@@ -113,7 +110,7 @@ const NavbarWithoutLogin = () => {
                             {t("navbar.home")}
                         </Link>
                         <Link 
-                            href="#about" 
+                            to="#about" 
                             className={`block text-base font-semibold transition-colors ${
                                 isScrolled
                                     ? 'text-gray-700 hover:text-green-600'
@@ -124,7 +121,7 @@ const NavbarWithoutLogin = () => {
                             {t("navbar.about")}
                         </Link>
                         <Link 
-                            href="#services" 
+                            to="#services" 
                             className={`block text-base font-semibold transition-colors ${
                                 isScrolled
                                     ? 'text-gray-700 hover:text-green-600'
@@ -135,7 +132,7 @@ const NavbarWithoutLogin = () => {
                             {t("navbar.services")}
                         </Link>
                         <Link
-                            href="#contact"
+                            to="#contact"
                             className={`block text-base font-semibold transition-colors ${
                                 isScrolled
                                     ? 'text-gray-700 hover:text-green-600'
@@ -150,7 +147,7 @@ const NavbarWithoutLogin = () => {
                             <div className="flex justify-center">
                                 <LanguageSwitcher />
                             </div>
-                            <Link href="/login" onClick={() => setIsMobileMenuOpen(false)}>
+                            <Link to="/login" onClick={() => setIsMobileMenuOpen(false)}>
                                 <Button className="w-full bg-green-600 hover:bg-green-700">
                                     {t("navbar.login")}
                                 </Button>

@@ -1,6 +1,4 @@
 // src/app/dashboard/broker/delivery-tracking/BrokerDeliveryStatusCard.tsx
-'use client';
-
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
@@ -24,7 +22,7 @@ import {
 } from 'lucide-react';
 import { DeliveryTrackingData, DeliveryStep } from '@/services/deliveryService';
 import deliveryService from '@/services/deliveryService';
-import { useRouter } from 'next/navigation';
+import { useNavigate } from 'react-router';
 import { useToast } from '@/hooks/use-toast';
 import loadService from '@/services/loadService';
 import { useState } from 'react';
@@ -38,7 +36,7 @@ export default function BrokerDeliveryStatusCard({
     delivery,
     onRefresh
 }: BrokerDeliveryStatusCardProps) {
-    const router = useRouter();
+    const navigate = useNavigate();
     const { toast } = useToast();
     const [loading, setLoading] = useState(false);
     const [selectedDocumentType, setSelectedDocumentType] = useState<'pickup' | 'delivery' | 'cancellation' | null>(null);
@@ -122,7 +120,7 @@ export default function BrokerDeliveryStatusCard({
             }
 
             // Broker, sender ile mesajlaşmalı
-            router.push(`/dashboard/messages/load/${loadIdToUse}?otherUserId=${loadData.sender.userId}`);
+            navigate(`/dashboard/messages/load/${loadIdToUse}?otherUserId=${loadData.sender.userId}`);
         } catch (error: any) {
             console.error('Get load by ID error:', error);
             toast({

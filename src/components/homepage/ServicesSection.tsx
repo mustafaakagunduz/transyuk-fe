@@ -1,6 +1,4 @@
 // components/ServicesSection.tsx
-"use client"
-
 import { Truck, Ship, User, Users } from "lucide-react"
 import { Card, CardContent } from "@/components/ui/card"
 import { useLanguage } from "@/context/LanguageContext"

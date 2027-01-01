@@ -1,7 +1,5 @@
-"use client"
-
 import { useEffect, useState } from 'react';
-import { useRouter, useSearchParams } from 'next/navigation';
+import { useNavigate, useSearchParams } from 'react-router';
 import { useAuth } from "@/context/AuthContext";
 import ProtectedRoute from "@/components/auth/ProtectedRoute";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -60,8 +58,8 @@ import { formatDate, formatDateTime, formatTime } from '@/utils/dateUtils';
 
 function BrokerOfferCreate() {
     const { user, isAuthenticated, isLoading } = useAuth();
-    const router = useRouter();
-    const searchParams = useSearchParams();
+    const navigate = useNavigate();
+    const [searchParams] = useSearchParams();
     const { t } = useLanguage();
     const dispatch = useAppDispatch();
     const { toast } = useToast();
@@ -110,16 +108,16 @@ function BrokerOfferCreate() {
     // Redirect non-broker users
     useEffect(() => {
         if (!isLoading && (!isAuthenticated || user?.role !== 'BROKER')) {
-            router.push('/dashboard');
+            navigate('/dashboard');
         }
-    }, [isLoading, isAuthenticated, user, router]);
+    }, [isLoading, isAuthenticated, user, navigate]);
 
     // Redirect if no loadId
     useEffect(() => {
         if (!loadId) {
-            router.push('/dashboard/broker/available-loads');
+            navigate('/dashboard/broker/available-loads');
         }
-    }, [loadId, router]);
+    }, [loadId, navigate]);
 
     const getDateString = (dateStr: string) => {
         try {
@@ -198,10 +196,10 @@ function BrokerOfferCreate() {
 
             // 1 saniye bekleyip available-loads sayfasına yönlendir
             setTimeout(() => {
-                router.push('/dashboard/broker/available-loads');
+                navigate('/dashboard/broker/available-loads');
             }, 1000);
         }
-    }, [createOfferSuccess, router, toast]);
+    }, [createOfferSuccess, navigate, toast]);
 
     // Ship selection handler
     const handleShipSelect = (shipId: string) => {
@@ -319,7 +317,7 @@ function BrokerOfferCreate() {
                         <AlertCircle className="h-12 w-12 text-red-500 mx-auto mb-4" />
                         <h3 className="text-lg font-medium text-red-800 mb-2">Yük Bulunamadı</h3>
                         <p className="text-red-600 mb-4">Belirtilen yük bilgilerine ulaşılamadı.</p>
-                        <Button onClick={() => router.push('/dashboard/broker/available-loads')}>
+                        <Button onClick={() => navigate('/dashboard/broker/available-loads')}>
                             Açık Yüklere Dön
                         </Button>
                     </CardContent>
@@ -336,7 +334,7 @@ function BrokerOfferCreate() {
                     <Button
                         variant="outline"
                         size="sm"
-                        onClick={() => router.back()}
+                        onClick={() => navigate(-1)}
                         className="flex items-center gap-2"
                     >
                         <ArrowLeft className="h-4 w-4" />
@@ -852,7 +850,7 @@ function BrokerOfferCreate() {
                                             <Button
                                                 type="button"
                                                 variant="outline"
-                                                onClick={() => router.back()}
+                                                onClick={() => navigate(-1)}
                                                 disabled={createOfferLoading}
                                             >
                                                 İptal

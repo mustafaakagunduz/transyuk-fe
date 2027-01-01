@@ -1,10 +1,8 @@
 // src/app/dashboard/messages/load/[loadId]/LoadMessagingContent.tsx
-'use client';
-
 import { useState, useEffect, useRef } from 'react';
 import { useAuth } from '@/context/AuthContext';
 import { useLanguage } from '@/context/LanguageContext';
-import { useSearchParams } from 'next/navigation';
+import { useSearchParams, useNavigate } from 'react-router';
 import ProtectedRoute from '@/components/auth/ProtectedRoute';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -25,7 +23,6 @@ import {
     MapPin,
     Weight
 } from 'lucide-react';
-import { useRouter } from 'next/navigation';
 import { useToast } from '@/hooks/use-toast';
 import loadService from "@/services/loadService";
 import messageService, { MessageType, MessagePriority, MessageCategory, MessageResponse } from "@/services/messageService";
@@ -57,9 +54,9 @@ export default function LoadMessagingContent({ loadId }: LoadMessagingContentPro
     const isPollingActiveRef = useRef(true);
     const { user } = useAuth();
     const { t } = useLanguage();
-    const router = useRouter();
+    const navigate = useNavigate();
     const { toast } = useToast();
-    const searchParams = useSearchParams();
+    const [searchParams] = useSearchParams();
     const messagesEndRef = useRef<HTMLDivElement>(null);
     const messagesContainerRef = useRef<HTMLDivElement>(null);
     const userScrolledUpRef = useRef(false);
@@ -590,7 +587,7 @@ export default function LoadMessagingContent({ loadId }: LoadMessagingContentPro
                         <p className="text-red-600">Geçersiz mesajlaşma parametresi</p>
                         <Button
                             variant="outline"
-                            onClick={() => router.push('/dashboard/messages')}
+                            onClick={() => navigate('/dashboard/messages')}
                             className="mt-4"
                         >
                             Mesajlara Dön
@@ -609,7 +606,7 @@ export default function LoadMessagingContent({ loadId }: LoadMessagingContentPro
                     <Button
                         variant="outline"
                         size="sm"
-                        onClick={() => router.push('/dashboard/messages')}
+                        onClick={() => navigate('/dashboard/messages')}
                     >
                         <ArrowLeft className="h-4 w-4 mr-2" />
                         Mesajlara Dön

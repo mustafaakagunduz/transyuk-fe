@@ -1,9 +1,9 @@
 // src/app/dashboard/messages/load/[loadId]/page.tsx
-import { LoadMessagingPageProps } from '@/types/next';
+import { useParams } from 'react-router';
 import LoadMessagingContent from './LoadMessagingContent';
 
-export default async function LoadMessagingPage({ params }: LoadMessagingPageProps) {
-    const { loadId } = await params;
+export default function LoadMessagingPage() {
+    const { loadId = '' } = useParams();
 
     return <LoadMessagingContent loadId={loadId} />;
 }

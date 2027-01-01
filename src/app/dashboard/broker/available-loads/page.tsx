@@ -1,8 +1,6 @@
 // src/app/dashboard/broker/available-loads/page.tsx
-"use client"
-
 import { useEffect, useState } from 'react';
-import { useRouter } from 'next/navigation';
+import { useNavigate } from 'react-router';
 import { useAuth } from "@/context/AuthContext";
 import ProtectedRoute from "@/components/auth/ProtectedRoute";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -56,7 +54,7 @@ import {
 
 export default function BrokerAvailableLoads() {
     const { user, isAuthenticated, isLoading } = useAuth();
-    const router = useRouter();
+    const navigate = useNavigate();
     const { t } = useLanguage();
     const dispatch = useAppDispatch();
     const { toast } = useToast();
@@ -83,9 +81,9 @@ export default function BrokerAvailableLoads() {
     // Redirect non-broker users
     useEffect(() => {
         if (!isLoading && (!isAuthenticated || user?.role !== 'BROKER')) {
-            router.push('/dashboard');
+            navigate('/dashboard');
         }
-    }, [isLoading, isAuthenticated, user, router]);
+    }, [isLoading, isAuthenticated, user, navigate]);
 
     useEffect(() => {
         if (availableLoads.length > 0) {
@@ -240,7 +238,7 @@ export default function BrokerAvailableLoads() {
 
     const handleOfferClick = (load: Load) => {
         setSelectedLoad(load);
-        router.push(`/dashboard/broker/offers/create?loadId=${load.id}`);
+        navigate(`/dashboard/broker/offers/create?loadId=${load.id}`);
     };
 
     const handleViewDetails = (load: Load) => {
@@ -253,7 +251,7 @@ export default function BrokerAvailableLoads() {
     // Mesajlaşma fonksiyonu - şimdilik devre dışı
     // const handleMessageSender = (load: Load) => {
     //     if (load.sender?.id) {
-    //         router.push(`/dashboard/messages/load/${load.id}?otherUserId=${load.sender.id}`);
+    //         navigate(`/dashboard/messages/load/${load.id}?otherUserId=${load.sender.id}`);
     //     } else {
     //         console.log('Debug - Load object:', load);
     //         toast({
@@ -909,7 +907,7 @@ export default function BrokerAvailableLoads() {
                                             className="flex-1"
                                             onClick={() => {
                                                 if (selectedLoad.sender?.id) {
-                                                    router.push(`/dashboard/sender-profile/${selectedLoad.sender.id}`);
+                                                    navigate(`/dashboard/sender-profile/${selectedLoad.sender.id}`);
                                                 } else {
                                                     toast({
                                                         title: 'Hata',

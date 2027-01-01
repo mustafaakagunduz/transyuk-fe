@@ -1,8 +1,6 @@
 // src/app/dashboard/sender/loads/LoadsPageContent.tsx
-"use client"
-
 import { useState, useEffect } from 'react';
-import { useRouter } from 'next/navigation';
+import { useNavigate } from 'react-router';
 import ProtectedRoute from "@/components/auth/ProtectedRoute";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -22,7 +20,7 @@ import { formatDate, formatDateTime, formatTime } from '@/utils/dateUtils';
 
 
 export default function LoadsPageContent() {
-    const router = useRouter();
+    const navigate = useNavigate();
     const { t } = useLanguage();
 
     const dispatch = useAppDispatch()
@@ -66,7 +64,7 @@ export default function LoadsPageContent() {
 
 
     const handleNewLoadClick = () => {
-        router.push('/dashboard/sender/loads/new-load');
+        navigate('/dashboard/sender/loads/new-load');
     };
 
     const refreshLoads = () => {

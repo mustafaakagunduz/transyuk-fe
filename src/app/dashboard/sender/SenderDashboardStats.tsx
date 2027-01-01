@@ -1,6 +1,4 @@
 // src/components/dashboard/sender/SenderDashboardStats.tsx
-"use client"
-
 import { useEffect, useState } from 'react';
 import { Card, CardContent } from "@/components/ui/card";
 import { Package, Truck, CheckCircle, AlertCircle } from "lucide-react";

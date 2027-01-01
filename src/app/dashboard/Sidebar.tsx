@@ -1,8 +1,5 @@
 // src/app/dashboard/Sidebar.tsx
-"use client"
-
-import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { Link, useLocation } from 'react-router';
 import { useState, useEffect } from "react";
 import {
     Home,
@@ -55,7 +52,7 @@ const NotificationBadge = ({ count }: { count: number }) => {
 };
 
 export default function Sidebar() {
-    const pathname = usePathname();
+    const { pathname } = useLocation();
     const { user } = useAuth();
     const { t } = useLanguage();
     const dispatch = useAppDispatch();
@@ -270,7 +267,7 @@ export default function Sidebar() {
                             return (
                                 <Link
                                     key={item.href}
-                                    href={item.href}
+                                    to={item.href}
                                     className={cn(
                                         "flex items-center px-4 py-3 text-sm font-medium rounded-md relative",
                                         isActive

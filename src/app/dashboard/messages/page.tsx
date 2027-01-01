@@ -1,8 +1,6 @@
 // src/app/dashboard/messages/page.tsx
-"use client"
-
 import { useEffect, useState } from 'react';
-import { useRouter } from 'next/navigation';
+import { useNavigate } from 'react-router';
 import { useAuth } from "@/context/AuthContext";
 import ProtectedRoute from "@/components/auth/ProtectedRoute";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -29,7 +27,7 @@ import { formatDate } from '@/utils/dateUtils';
 
 export default function MessagesPage() {
     const { user, isAuthenticated, isLoading } = useAuth();
-    const router = useRouter();
+    const navigate = useNavigate();
     const { t } = useLanguage();
     const { toast } = useToast();
     const dispatch = useAppDispatch();
@@ -44,9 +42,9 @@ export default function MessagesPage() {
     // Redirect unauthenticated users
     useEffect(() => {
         if (!isLoading && !isAuthenticated) {
-            router.push('/auth/login');
+            navigate('/auth/login');
         }
-    }, [isLoading, isAuthenticated, router]);
+    }, [isLoading, isAuthenticated, navigate]);
 
     // Load conversations on mount
     useEffect(() => {
@@ -168,7 +166,7 @@ export default function MessagesPage() {
         // Admin destek konuşması için null yerine "admin-support" kullan
         const finalLoadId = loadId === null || loadId === 'null' ? 'admin-support' : loadId;
 
-        router.push(`/dashboard/messages/load/${finalLoadId}?otherUserId=${otherUserId}`);
+        navigate(`/dashboard/messages/load/${finalLoadId}?otherUserId=${otherUserId}`);
 
         // Konuşmaya girince o konuşmanın unread count'ını sıfırla (UI güncelleme)
         setTimeout(() => {
@@ -303,7 +301,7 @@ export default function MessagesPage() {
                                 className="bg-green-600 hover:bg-green-700"
                                 onClick={() => {
                                     // Admin ile genel konuşma için özel bir "system-admin" load ID kullan
-                                    router.push(`/dashboard/messages/admin-contact`);
+                                    navigate(`/dashboard/messages/admin-contact`);
                                 }}
                             >
                                 <MessageSquare className="h-4 w-4 mr-2" />

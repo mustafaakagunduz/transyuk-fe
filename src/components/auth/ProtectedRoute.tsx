@@ -1,8 +1,6 @@
 // src/components/ProtectedRoute.tsx
-'use client';
-
 import { useAuth } from "@/context/AuthContext";
-import { useRouter, usePathname } from 'next/navigation';
+import { useNavigate, useLocation } from 'react-router';
 import { ReactNode, useEffect } from 'react';
 import { useLanguage } from "@/context/LanguageContext";
 
@@ -13,8 +11,8 @@ type ProtectedRouteProps = {
 
 export default function ProtectedRoute({ children, allowedRoles = [] }: ProtectedRouteProps) {
     const { isAuthenticated, isLoading, user } = useAuth();
-    const router = useRouter();
-    const pathname = usePathname();
+    const navigate = useNavigate();
+    const { pathname } = useLocation();
     const { t } = useLanguage();
 
     useEffect(() => {
@@ -23,16 +21,16 @@ export default function ProtectedRoute({ children, allowedRoles = [] }: Protecte
 
         // Kimlik doğrulama kontrolü
         if (!isAuthenticated) {
-            router.push('/');
+            navigate('/');
             return;
         }
 
         // Rol kontrolü
         if (allowedRoles.length > 0 && user && !allowedRoles.includes(user.role as any)) {
             // Yetkisiz erişim, dashboard'a yönlendir
-            router.push('/dashboard');
+            navigate('/dashboard');
         }
-    }, [isLoading, isAuthenticated, user, allowedRoles, router, pathname]);
+    }, [isLoading, isAuthenticated, user, allowedRoles, navigate, pathname]);
 
     // Her role göre erişim kısıtlaması için basit helper fonksiyon
     const isAllowed = (user: any, allowedRoles: ('ADMIN' | 'SENDER' | 'CARRIER' | 'BROKER')[]): boolean => {

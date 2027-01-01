@@ -1,5 +1,3 @@
-'use client';
-
 import { useState, useEffect } from 'react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
@@ -25,11 +23,11 @@ import { useAppDispatch, useAppSelector } from '@/hooks/redux';
 import { fetchCompletedDeliveries } from '@/store/slices/loadsSlice';
 import { LoadStatus } from '@/services/loadService';
 import { formatDate, formatDateTime, formatTime } from '@/utils/dateUtils';
-import { useRouter } from 'next/navigation';
+import { useNavigate } from 'react-router';
 
 export default function CompletedDeliveriesContent() {
     const dispatch = useAppDispatch();
-    const router = useRouter();
+    const navigate = useNavigate();
     const {
         completedDeliveries,
         completedDeliveriesLoading
@@ -250,7 +248,7 @@ export default function CompletedDeliveriesContent() {
                                         <Button
                                             variant="outline"
                                             size="sm"
-                                            onClick={() => router.push(`/dashboard/sender/profile/${load.sender?.id}`)}
+                                            onClick={() => navigate(`/dashboard/sender/profile/${load.sender?.id}`)}
                                             className="flex items-center gap-2"
                                         >
                                             <User className="h-4 w-4" />

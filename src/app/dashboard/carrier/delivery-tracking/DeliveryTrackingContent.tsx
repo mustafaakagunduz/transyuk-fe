@@ -1,6 +1,4 @@
 // src/app/dashboard/carrier/delivery-tracking/DeliveryTrackingContent.tsx - YENİ DOSYA
-'use client';
-
 import { useState, useEffect } from 'react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
@@ -17,11 +15,11 @@ import DocumentUploadModal from './DocumentUploadModal';
 import { DeliveryStep } from '@/services/deliveryService';
 import deliveryService from '@/services/deliveryService';
 import loadService from '@/services/loadService';
-import { useRouter } from 'next/navigation';
+import { useNavigate } from 'react-router';
 
 export default function DeliveryTrackingContent() {
     const dispatch = useAppDispatch();
-    const router = useRouter();
+    const navigate = useNavigate();
     const { toast } = useToast();
     const { user } = useAuth();
     const {
@@ -49,7 +47,7 @@ export default function DeliveryTrackingContent() {
                 return;
             }
 
-            router.push(`/dashboard/messages/load/${loadId}?otherUserId=${loadData.sender.userId}`);
+            navigate(`/dashboard/messages/load/${loadId}?otherUserId=${loadData.sender.userId}`);
         } catch (error) {
             toast({
                 title: "Hata",

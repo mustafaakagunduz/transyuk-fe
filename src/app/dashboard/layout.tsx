@@ -1,22 +1,17 @@
-"use client"
-
-import { ReactNode, useEffect } from 'react';
 import { useAuth } from "@/context/AuthContext";
 import { Button } from "@/components/ui/button";
-import Link from "next/link";
+import { Link, Outlet, useNavigate } from 'react-router';
 import { useLanguage } from "@/context/LanguageContext";
-import { useRouter } from 'next/navigation';
-import Image from 'next/image';
 import Sidebar from "./Sidebar";
 
-export default function DashboardLayout({ children }: { children: ReactNode }) {
+export default function DashboardLayout() {
     const { logout, user, isLoading } = useAuth();
     const { t } = useLanguage();
-    const router = useRouter();
+    const navigate = useNavigate();
 
     const handleLogout = async () => {
         await logout();
-        router.push('/');
+        navigate('/');
     };
 
     const getRoleName = (role: string) => {
@@ -78,8 +73,8 @@ export default function DashboardLayout({ children }: { children: ReactNode }) {
                     <div className="flex items-center">
                         {/* Mobile'da sidebar için boşluk, desktop'ta sol üstte */}
                         <div className="ml-12 md:ml-4">
-                            <Link href="/dashboard">
-                                <Image
+                            <Link to="/dashboard">
+                                <img
                                     src="/assets/images/transyuk.png"
                                     alt="TRANSYÜK Logo"
                                     width={150}
@@ -117,7 +112,7 @@ export default function DashboardLayout({ children }: { children: ReactNode }) {
             <div className="flex flex-1 relative">
                 <Sidebar />
                 <main className="flex-1 overflow-auto bg-gray-50 w-full md:w-auto">
-                    {children}
+                    <Outlet />
                 </main>
             </div>
 

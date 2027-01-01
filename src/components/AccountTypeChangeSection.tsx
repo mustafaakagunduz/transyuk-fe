@@ -1,6 +1,4 @@
 // src/components/AccountTypeChangeSection.tsx
-'use client';
-
 import { useState, useEffect } from 'react';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';

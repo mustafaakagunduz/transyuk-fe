@@ -1,43 +1,43 @@
 // src/lib/config.ts
 export const config = {
     // Environment bilgileri
-    env: process.env.NEXT_PUBLIC_APP_ENV || 'development',
-    isDevelopment: process.env.NEXT_PUBLIC_APP_ENV === 'development',
-    isProduction: process.env.NEXT_PUBLIC_APP_ENV === 'production',
+    env: import.meta.env.VITE_APP_ENV || 'development',
+    isDevelopment: import.meta.env.VITE_APP_ENV === 'development',
+    isProduction: import.meta.env.VITE_APP_ENV === 'production',
 
     // API ayarları
     api: {
-        baseUrl: process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8080/api/v1',
-        timeout: parseInt(process.env.NEXT_PUBLIC_API_TIMEOUT || '15000'),
+        baseUrl: import.meta.env.VITE_API_URL || 'http://localhost:8080/api/v1',
+        timeout: parseInt(import.meta.env.VITE_API_TIMEOUT || '15000'),
     },
 
     // Site ayarları
     site: {
-        url: process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000',
+        url: import.meta.env.VITE_SITE_URL || 'http://localhost:3000',
         name: 'Transyük',
         description: 'Navlun ve Kargo Takip Sistemi'
     },
 
     // Feature flags
     features: {
-        analytics: process.env.NEXT_PUBLIC_ENABLE_ANALYTICS === 'true',
-        debug: process.env.NEXT_PUBLIC_ENABLE_DEBUG === 'true',
-        mockData: process.env.NEXT_PUBLIC_ENABLE_MOCK_DATA === 'true',
+        analytics: import.meta.env.VITE_ENABLE_ANALYTICS === 'true',
+        debug: import.meta.env.VITE_ENABLE_DEBUG === 'true',
+        mockData: import.meta.env.VITE_ENABLE_MOCK_DATA === 'true',
     },
 
     // Security
     security: {
-        recaptchaSiteKey: process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY || '',
+        recaptchaSiteKey: import.meta.env.VITE_RECAPTCHA_SITE_KEY || '',
     },
 
     // Logging
     logging: {
-        level: process.env.NEXT_PUBLIC_LOG_LEVEL || 'info',
+        level: import.meta.env.VITE_LOG_LEVEL || 'info',
     },
 
     // CDN (gerekirse)
     cdn: {
-        url: process.env.NEXT_PUBLIC_CDN_URL || '',
+        url: import.meta.env.VITE_CDN_URL || '',
     }
 };
 

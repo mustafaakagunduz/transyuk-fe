@@ -1,7 +1,5 @@
-"use client"
-
 import { useEffect, useState } from 'react';
-import { useRouter } from 'next/navigation';
+import { useNavigate } from 'react-router';
 import { useAuth } from "@/context/AuthContext";
 import ProtectedRoute from "@/components/auth/ProtectedRoute";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -51,7 +49,7 @@ import carrierService, { CarrierStatistics } from "@/services/carrierService";
 
 export default function CarrierDashboard() {
     const { user, isAuthenticated, isLoading } = useAuth();
-    const router = useRouter();
+    const navigate = useNavigate();
     const { t } = useLanguage();
     const { toast } = useToast();
     const [currentTime, setCurrentTime] = useState(new Date());
@@ -71,9 +69,9 @@ export default function CarrierDashboard() {
     // Giriş yapmamış veya carrier olmayan kullanıcıları yönlendir
     useEffect(() => {
         if (!isLoading && (!isAuthenticated || user?.role !== 'CARRIER')) {
-            router.push('/dashboard');
+            navigate('/dashboard');
         }
-    }, [isLoading, isAuthenticated, user, router]);
+    }, [isLoading, isAuthenticated, user, navigate]);
 
     // Load statistics from backend
     useEffect(() => {
@@ -244,7 +242,7 @@ export default function CarrierDashboard() {
                         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
                             <Card
                                 className="shadow-lg border-l-4 border-l-purple-500 bg-gradient-to-r from-purple-50 to-white cursor-pointer hover:shadow-xl transition-shadow"
-                                onClick={() => router.push('/dashboard/carrier/earnings')}
+                                onClick={() => navigate('/dashboard/carrier/earnings')}
                             >
                                 <CardContent className="p-6">
                                     <div className="flex items-center justify-between">
@@ -267,7 +265,7 @@ export default function CarrierDashboard() {
 
                             <Card
                                 className="shadow-lg border-l-4 border-l-blue-500 bg-gradient-to-r from-blue-50 to-white cursor-pointer hover:shadow-xl transition-shadow"
-                                onClick={() => router.push('/dashboard/carrier/delivery-tracking')}
+                                onClick={() => navigate('/dashboard/carrier/delivery-tracking')}
                             >
                                 <CardContent className="p-6">
                                     <div className="flex items-center justify-between">
@@ -288,7 +286,7 @@ export default function CarrierDashboard() {
 
                             <Card
                                 className="shadow-lg border-l-4 border-l-green-500 bg-gradient-to-r from-green-50 to-white cursor-pointer hover:shadow-xl transition-shadow"
-                                onClick={() => router.push('/dashboard/carrier/carrier-completed-deliveries')}
+                                onClick={() => navigate('/dashboard/carrier/carrier-completed-deliveries')}
                             >
                                 <CardContent className="p-6">
                                     <div className="flex items-center justify-between">
@@ -309,7 +307,7 @@ export default function CarrierDashboard() {
 
                             <Card
                                 className="shadow-lg border-l-4 border-l-emerald-500 bg-gradient-to-r from-emerald-50 to-white cursor-pointer hover:shadow-xl transition-shadow"
-                                onClick={() => router.push('/dashboard/carrier/eco-score')}
+                                onClick={() => navigate('/dashboard/carrier/eco-score')}
                             >
                                 <CardContent className="p-6">
                                     <div className="flex items-center justify-between">
@@ -641,7 +639,7 @@ export default function CarrierDashboard() {
                         {/* Success Story Footer */}
                         <div
                             className="mt-8 p-6 bg-gradient-to-r from-purple-600 to-blue-600 rounded-lg text-white cursor-pointer hover:shadow-2xl transition-all duration-300 transform hover:scale-[1.02]"
-                            onClick={() => router.push('/dashboard/carrier/fleet-analytics')}
+                            onClick={() => navigate('/dashboard/carrier/fleet-analytics')}
                         >
                             <div className="flex items-center justify-between">
                                 <div>

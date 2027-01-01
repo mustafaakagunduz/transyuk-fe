@@ -1,8 +1,6 @@
 // src/app/dashboard/broker/completed-deliveries/page.tsx
-"use client"
-
 import { useEffect, useState } from 'react'
-import { useRouter } from 'next/navigation'
+import { useNavigate } from 'react-router';
 import { CheckCircle, Package, Clock, MapPin, DollarSign, Calendar, Search, Weight, TruckIcon, User } from 'lucide-react'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
@@ -14,7 +12,7 @@ import { useToast } from '@/hooks/use-toast'
 import { formatDateTime } from '@/utils/dateUtils'
 
 export default function BrokerCompletedDeliveriesPage() {
-    const router = useRouter()
+    const navigate = useNavigate();
     const [deliveries, setDeliveries] = useState<DeliveryTrackingData[]>([])
     const [isLoading, setIsLoading] = useState(true)
     const [searchTerm, setSearchTerm] = useState('')
@@ -62,7 +60,7 @@ export default function BrokerCompletedDeliveriesPage() {
 
     const handleViewSenderProfile = (senderId?: string) => {
         if (senderId) {
-            router.push(`/dashboard/sender-profile/${senderId}`)
+            navigate(`/dashboard/sender-profile/${senderId}`)
         } else {
             toast({
                 title: 'Hata',

@@ -1,14 +1,12 @@
-"use client"
-
 import { useEffect, useState, Suspense } from 'react'
-import { useRouter, useSearchParams } from 'next/navigation'
+import { useNavigate, useSearchParams } from 'react-router';
 import { Loader2 } from 'lucide-react'
 import { useAuth } from '@/context/AuthContext'
 import { setCookie } from '@/lib/cookieUtils'
 
 function OAuth2Callback() {
-    const router = useRouter()
-    const searchParams = useSearchParams()
+    const navigate = useNavigate();
+    const [searchParams] = useSearchParams();
     const { setUser } = useAuth()
     const [error, setError] = useState<string | null>(null)
 
@@ -35,7 +33,7 @@ function OAuth2Callback() {
                 if (errorParam) {
                     setError(errorParam)
                     setTimeout(() => {
-                        router.push('/login')
+                        navigate('/login')
                     }, 3000)
                     return
                 }
@@ -44,7 +42,7 @@ function OAuth2Callback() {
                 if (!token || !refreshToken || !userId || !email) {
                     setError('OAuth2 authentication bilgileri eksik')
                     setTimeout(() => {
-                        router.push('/login')
+                        navigate('/login')
                     }, 3000)
                     return
                 }
@@ -68,7 +66,7 @@ function OAuth2Callback() {
 
                 // User bilgilerini al ve context'e set et
                 try {
-                    const backendUrl = process.env.NEXT_PUBLIC_BACKEND_URL || 'http://localhost:8080'
+                    const backendUrl = import.meta.env.VITE_BACKEND_URL || 'http://localhost:8080'
                     const response = await fetch(`${backendUrl}/api/v1/auth/me`, {
                         headers: {
                             'Authorization': `Bearer ${token}`,
@@ -107,13 +105,13 @@ function OAuth2Callback() {
                 console.error('OAuth2 callback error:', err)
                 setError('Giriş işlemi sırasında bir hata oluştu')
                 setTimeout(() => {
-                    router.push('/login')
+                    navigate('/login')
                 }, 3000)
             }
         }
 
         handleOAuth2Callback()
-    }, [searchParams, router, setUser])
+    }, [searchParams, navigate, setUser])
 
     if (error) {
         return (

@@ -1,5 +1,3 @@
-"use client"
-
 import { useState, useEffect } from 'react';
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -16,14 +14,14 @@ import {
     RefreshCcw
 } from "lucide-react";
 import { useAuth } from "@/context/AuthContext";
-import { useRouter } from 'next/navigation';
+import { useNavigate } from 'react-router';
 import { useToast } from "@/hooks/use-toast";
 import messageService, { ConversationResponse } from '@/services/messageService';
 import { formatDate } from '@/utils/dateUtils';
 
 export default function MessagesTab() {
     const { user } = useAuth();
-    const router = useRouter();
+    const navigate = useNavigate();
     const { toast } = useToast();
 
     const [conversations, setConversations] = useState<ConversationResponse[]>([]);
@@ -80,7 +78,7 @@ export default function MessagesTab() {
     };
 
     const handleConversationClick = (loadId: string, otherUserId: string) => {
-        router.push(`/dashboard/messages/load/${loadId}?otherUserId=${otherUserId}`);
+        navigate(`/dashboard/messages/load/${loadId}?otherUserId=${otherUserId}`);
     };
 
     const handleRefresh = () => {

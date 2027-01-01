@@ -1,7 +1,5 @@
-"use client"
-
 import { useEffect, useState } from 'react';
-import { useRouter } from 'next/navigation';
+import { useNavigate } from 'react-router';
 import { useAuth } from "@/context/AuthContext";
 import ProtectedRoute from "@/components/auth/ProtectedRoute";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -34,7 +32,7 @@ import AccountTypeChangeSection from '@/components/AccountTypeChangeSection';
 
 export default function BrokerProfilePage() {
     const { user, isAuthenticated, isLoading } = useAuth();
-    const router = useRouter();
+    const navigate = useNavigate();
     const [brokerProfile, setBrokerProfile] = useState<BrokerProfile | null>(null);
     const [dataLoading, setDataLoading] = useState(true);
     const [isEditing, setIsEditing] = useState(false);
@@ -54,9 +52,9 @@ export default function BrokerProfilePage() {
     // Giriş yapmamış veya broker olmayan kullanıcıları yönlendir
     useEffect(() => {
         if (!isLoading && (!isAuthenticated || user?.role !== 'BROKER')) {
-            router.push('/dashboard');
+            navigate('/dashboard');
         }
-    }, [isLoading, isAuthenticated, user, router]);
+    }, [isLoading, isAuthenticated, user, navigate]);
 
     // Broker profilini yükle
     useEffect(() => {

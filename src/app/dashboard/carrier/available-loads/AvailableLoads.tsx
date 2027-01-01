@@ -1,8 +1,6 @@
 // src/app/dashboard/carrier/available-loads/AvailableLoads.tsx
-'use client';
-
 import { useState, useEffect } from 'react';
-import { useRouter } from 'next/navigation';
+import { useNavigate } from 'react-router';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -40,7 +38,7 @@ import { createOffer } from '@/store/slices/offersSlice';
 import { formatDate } from '@/utils/dateUtils';
 
 export default function AvailableLoadsPage() {
-    const router = useRouter();
+    const navigate = useNavigate();
     const dispatch = useAppDispatch();
     const {
         availableLoads,
@@ -145,7 +143,7 @@ export default function AvailableLoadsPage() {
     const handleMessageSender = (load: Load) => {
         // Backend'den gelen Load objesinde sender.userId'yi kullan (User ID, profile ID değil)
         if (load.sender?.userId) {
-            router.push(`/dashboard/messages/load/${load.id}?otherUserId=${load.sender.userId}`);
+            navigate(`/dashboard/messages/load/${load.id}?otherUserId=${load.sender.userId}`);
         } else {
             toast({
                 title: 'Hata',
@@ -547,7 +545,7 @@ export default function AvailableLoadsPage() {
                                         <Button
                                             variant="outline"
                                             size="sm"
-                                            onClick={() => router.push(`/dashboard/sender-profile/${selectedLoad.sender?.id}`)}
+                                            onClick={() => navigate(`/dashboard/sender-profile/${selectedLoad.sender?.id}`)}
                                             className="text-blue-600 hover:text-blue-700 hover:bg-blue-50"
                                         >
                                             <ExternalLink className="h-4 w-4 mr-2" />

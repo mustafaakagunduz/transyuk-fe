@@ -1,7 +1,5 @@
-"use client"
-
 import { useEffect, useState } from 'react';
-import { useRouter } from 'next/navigation';
+import { useNavigate } from 'react-router';
 import { useAuth } from "@/context/AuthContext";
 import ProtectedRoute from "@/components/auth/ProtectedRoute";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -26,7 +24,7 @@ import { formatDateTime, formatDate } from '@/utils/dateUtils';
 
 export default function CarrierCompletedDeliveriesPage() {
     const { user, isAuthenticated, isLoading } = useAuth();
-    const router = useRouter();
+    const navigate = useNavigate();
     const { toast } = useToast();
     const [loading, setLoading] = useState(true);
     const [deliveries, setDeliveries] = useState<DeliveryStatus[]>([]);
@@ -34,9 +32,9 @@ export default function CarrierCompletedDeliveriesPage() {
 
     useEffect(() => {
         if (!isLoading && (!isAuthenticated || user?.role !== 'CARRIER')) {
-            router.push('/dashboard');
+            navigate('/dashboard');
         }
-    }, [isLoading, isAuthenticated, user, router]);
+    }, [isLoading, isAuthenticated, user, navigate]);
 
     useEffect(() => {
         const loadData = async () => {
@@ -96,7 +94,7 @@ export default function CarrierCompletedDeliveriesPage() {
                     <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 mb-6 md:mb-8">
                         <Button
                             variant="outline"
-                            onClick={() => router.back()}
+                            onClick={() => navigate(-1)}
                             className="flex items-center gap-2"
                         >
                             <ArrowLeft className="h-4 w-4" />
@@ -244,7 +242,7 @@ export default function CarrierCompletedDeliveriesPage() {
                                             <div className="flex flex-col gap-2">
                                                 <Button
                                                     variant="outline"
-                                                    onClick={() => router.push(`/dashboard/carrier/delivery-tracking`)}
+                                                    onClick={() => navigate(`/dashboard/carrier/delivery-tracking`)}
                                                     className="w-full md:w-auto"
                                                 >
                                                     Detayları Gör

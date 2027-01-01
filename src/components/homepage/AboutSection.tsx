@@ -1,5 +1,3 @@
-"use client"
-
 import { Globe, Leaf, Users } from "lucide-react"
 import { useLanguage } from "@/context/LanguageContext"
 

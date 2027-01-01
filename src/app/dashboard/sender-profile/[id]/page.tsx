@@ -1,8 +1,6 @@
 // src/app/dashboard/sender-profile/[id]/page.tsx
-'use client';
-
 import { useEffect, useState } from 'react';
-import { useParams, useRouter } from 'next/navigation';
+import { useParams, useNavigate } from 'react-router';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -34,7 +32,7 @@ import { formatDate } from '@/utils/dateUtils';
 
 export default function SenderProfileViewPage() {
     const params = useParams();
-    const router = useRouter();
+    const navigate = useNavigate();
     const { toast } = useToast();
     const senderId = params.id as string;
 
@@ -135,7 +133,7 @@ export default function SenderProfileViewPage() {
                         <p className="text-gray-600 mb-6">
                             Aradığınız gönderici profili bulunamadı.
                         </p>
-                        <Button onClick={() => router.back()} className="w-full">
+                        <Button onClick={() => navigate(-1)} className="w-full">
                             <ArrowLeft className="h-4 w-4 mr-2" />
                             Geri Dön
                         </Button>
@@ -157,7 +155,7 @@ export default function SenderProfileViewPage() {
                     <Button
                         variant="ghost"
                         size="sm"
-                        onClick={() => router.back()}
+                        onClick={() => navigate(-1)}
                         className="hover:bg-white"
                     >
                         <ArrowLeft className="h-4 w-4 mr-2" />

@@ -1,7 +1,5 @@
-'use client';
-
 import { createContext, useContext, useState, useEffect, ReactNode } from 'react';
-import { useRouter } from 'next/navigation';
+import { useNavigate } from 'react-router';
 import authService from '@/services/authService';
 import { useToast } from '@/hooks/use-toast';
 import { setCookie, removeCookie, clearAllAuthCookies } from '@/lib/cookieUtils';
@@ -76,7 +74,7 @@ const getDashboardRoute = (role: string): string => {
 
 export function AuthProvider({ children }: { children: ReactNode }) {
     const [state, setState] = useState<AuthState>(defaultState);
-    const router = useRouter();
+    const navigate = useNavigate();
     const { toast } = useToast();
 
     useEffect(() => {
@@ -364,7 +362,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
                     variant: "default"
                 });
 
-                router.push('/login');
+                navigate('/login');
             }
         } catch (error) {
             console.error('Email verification completion error:', error);
@@ -385,7 +383,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
             verificationEmail: null,
             verificationPassword: null,
         }));
-        router.push('/login');
+        navigate('/login');
     };
 
     return (

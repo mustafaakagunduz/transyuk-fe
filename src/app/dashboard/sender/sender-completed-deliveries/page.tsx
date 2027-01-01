@@ -1,7 +1,5 @@
-"use client"
-
 import { useEffect, useState } from 'react';
-import { useRouter } from 'next/navigation';
+import { useNavigate } from 'react-router';
 import { useAuth } from "@/context/AuthContext";
 import ProtectedRoute from "@/components/auth/ProtectedRoute";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -56,7 +54,7 @@ import { Textarea } from "@/components/ui/textarea";
 
 export default function CompletedDeliveriesPage() {
     const { user, isAuthenticated, isLoading: authLoading } = useAuth();
-    const router = useRouter();
+    const navigate = useNavigate();
     const { t } = useLanguage();
     const { toast } = useToast();
     const [completedDeliveries, setCompletedDeliveries] = useState<Load[]>([]);
@@ -82,9 +80,9 @@ export default function CompletedDeliveriesPage() {
     // Giriş yapmamış veya sender olmayan kullanıcıları yönlendir
     useEffect(() => {
         if (!authLoading && (!isAuthenticated || user?.role !== 'SENDER')) {
-            router.push('/dashboard');
+            navigate('/dashboard');
         }
-    }, [authLoading, isAuthenticated, user, router]);
+    }, [authLoading, isAuthenticated, user, navigate]);
 
     // Fetch completed deliveries
     useEffect(() => {
@@ -413,7 +411,7 @@ export default function CompletedDeliveriesPage() {
                     <div className="mb-8">
                         <Button
                             variant="ghost"
-                            onClick={() => router.push('/dashboard/sender')}
+                            onClick={() => navigate('/dashboard/sender')}
                             className="mb-4"
                         >
                             <ArrowLeft className="h-4 w-4 mr-2" />
@@ -596,7 +594,7 @@ export default function CompletedDeliveriesPage() {
                                                                     size="default"
                                                                     onClick={(e) => {
                                                                         e.stopPropagation();
-                                                                        router.push(`/dashboard/carrier/profile/${delivery.carrier?.id}`);
+                                                                        navigate(`/dashboard/carrier/profile/${delivery.carrier?.id}`);
                                                                     }}
                                                                     className="bg-blue-600 hover:bg-blue-700 text-white"
                                                                 >
@@ -647,7 +645,7 @@ export default function CompletedDeliveriesPage() {
                                                                     size="default"
                                                                     onClick={(e) => {
                                                                         e.stopPropagation();
-                                                                        router.push(`/dashboard/broker/profile/${delivery.broker?.id}`);
+                                                                        navigate(`/dashboard/broker/profile/${delivery.broker?.id}`);
                                                                     }}
                                                                     className="bg-purple-600 hover:bg-purple-700 text-white"
                                                                 >
