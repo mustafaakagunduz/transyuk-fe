@@ -1,0 +1,717 @@
+{
+  "navbar": {
+    "home": "Ana Sayfa",
+    "about": "Hakkımızda",
+    "services": "Hizmetlerimiz",
+    "contact": "İletişim",
+    "blog": "Blog",
+    "login": "Giriş Yap / Üye Ol",
+    "logout": "Çıkış Yap"
+  },
+  "hero": {
+    "mainTitle": "LOJİSTİK EKOSİSTEMİNE ERİŞİM NOKTANIZ",
+    "subtitle": "Sevkiyat verilerinizi yönetin, verimliliğinizi arttırın",
+    "designedForYou": "Sizin İçin Tasarlandı",
+    "designedDescription": "Sevkiyat süreçlerinizi çevreye duyarlı ve interaktif bir şekilde gerçekleştirin",
+    "title": "Ekolojik Taşımacılık Çözümleri",
+    "description": "Taşımacıları ve taşıma hizmetine ihtiyaç duyanları birleştiriyoruz. Çevre dostu, verimli ve ekonomik taşımacılık için doğru adres.",
+    "getService": "Taşıma Hizmeti Al",
+    "joinAsCarrier": "Taşımacı Olarak Katıl",
+    "activeCarrier": "Aktif Taşımacı",
+    "company": "Firma",
+    "carbonDecrease": "Karbon Azaltma",
+    "joinAsBroker": "Aracı Olarak Katıl",
+    "safe": "%100 Güvenli",
+    "ecofriendly": "Çevre Dostu",
+    "sustainable": "Sürdürülebilir"
+  },
+  "about": {
+    "title": "Hakkımızda",
+    "subtitle": "Hakkımızda",
+    "description": "Transyük; taşımacılığın tüm boyutlarında verimli, şeffaf, güvenilir ve çevreci çözümler sunarak sürdürülebilir iş akış modellerini oluşturan, ilgili taraflara karar süreçlerinde fayda sağlayacak nitelikli veri setini sunmak ve geleceği bu bağlamda şekillendirecek teknolojileri geliştirmeyi hedeflemektedir.",
+    "platformValues": "Platformun sunduğu temel değerler; ulaştırma faaliyetlerinde sürdürülebilirlik bağlamında şeffaf ve güvenilir iş ortamının oluşturulması, karmaşık süreç yönetiminin ortadan kaldırılması, çok yönlü iş birliklerinin oluşmasına zemin hazırlamak, daha yeşil ve mavi bir gelecek için kaynak kullanımını en verimli düzeye taşımaktır.",
+    "differentiator": "Bu noktada ulusal ve uluslararası rakiplerimizden farklılaştığımız nokta, yük sahipleri ile lojistik hizmet sağlayıcılarını aynı ekosistemde buluşturarak ticari faaliyetlere bütüncül bir bakış açısıyla yapılmasını sağlayacak altyapıyı sağlıyor olmamızdır.",
+    "contribution": "Ulaştırma ekosisteme nasıl katkı sağlıyoruz? Zaman, maliyet ve kaynak kullanımını en aza indiren çözümlere ek olarak; açık, adil, güvenilir ve erişilebilir süreç yönetimine imkân verecek ulaştırma faaliyetlerini oluşturuyor, destekliyoruz.",
+    "mission": {
+      "title": "Misyon",
+      "description": "Lojistik iş akış süreçlerinde karşılaşılan belirsizlik ve karmaşıklıkları ortadan kaldırmak, tüm taraflar arasında şeffaf ve sorgulanabilir iş birliklerinin oluşmasına zemin hazırlamak ve sürdürülebilir bir gelecek için kaynak kullanımını en verimli düzeye taşımaktır."
+    },
+    "vision": {
+      "title": "Vizyon",
+      "description": "Dünya ticaretinde sürdürülebilirlik ilkesi kapsamında güvenilir, şeffaf, yenilikçi ve çevreci çözümleriyle öne çıkan, yalnızca içinde bulunduğu zamanın ihtiyaçlarını karşılayan bir sistem değil; geleceğin ticaret standartlarını inşa eden bütüncül bir ekosistemi kurmak."
+    },
+    "team": {
+      "title": "Ekibimiz",
+      "description": "Transyük.com ekibi yalnızca bugünün ihtiyaçlarını karşılayan bir ekip olmanın çok ötesinde, yarının üretim ve lojistik dünyasına yön vermeyi hedefleyen çok yönlü bir ekiptir."
+    }
+  },
+  "services": {
+    "title": "Nasıl Çalışır?",
+    "subtitle": "Hizmetlerimiz",
+    "description": "İhtiyacınıza uygun taşımacılık hizmetlerimiz ile tanışın.",
+    "userRoles": {
+      "sender": {
+        "title": "YÜK SAHİBİ",
+        "description": "Yüklerinizi oluşturun ve yük özelliklerine göre sistemden ilanınızı oluşturun. İlanınız kapsamında taşıyıcılardan gelecek teklifleri değerlendirin ve seçtiğiniz taşıyıcı ile anlaşmanızı gerçekleştirin"
+      },
+      "seaCarrier": {
+        "title": "DENİZ YOLU TAŞIYICISI",
+        "description": "Portföyünüzden yük ilanına uygun gemi türünü seçin ve sürece ilişkin tekliflerinizi yük sahibine iletin"
+      },
+      "landCarrier": {
+        "title": "KARA YOLU TAŞIYICISI",
+        "description": "Portföyünüzden yük ilanına uygun aracınızı seçin ve sürece ilişkin tekliflerinizi yük sahibine iletin"
+      }
+    },
+    "howItWorks": {
+      "senderProcess": "Yük sahipleri yüklerini tür, tarih, ağırlık, adres bilgileri, ulaştırma türü ve varsa ek açıklamalarını tanımlar ve taşıyıcılarda görüntülenmek üzeri yüklerini ilan ederler. İlgili yüke ait gelen teklifleri değerlendirebilir, teslimat bilgilerini görebilir, sürece dair gerekli belgeleri sisteme yükleyebilir ve daha birçok fonksiyonu sistem üzerinden işletebilirler.",
+      "brokerProcess": "Gemi Brokerleri, yük sahipleri tarafından çeşitli metrikler kapsamında ilan edilen yüklere ilişkin uygun gemi tipi ile teklif vererek taşıma operasyonu için müzakere sürecini başlatır. Gemi Brokeri aracılık performansını, tekliflerini, en iyi performans gösteren ortaklarını, pazar analizlerini ve ödeme takibi gibi birçok fonksiyonu sistem üzerinde çalıştırabilirler.",
+      "carrierProcess": "Kara Yolu Taşıyıcıları, yük sahipleri tarafından ilan edilen yüklere uygun araç seçimini yaparak taşımacılık faaliyeti ya da faaliyetleri için müzakere sürecini başlatır. Kara Yolu Taşıyıcıları, taşımacılık performanslarını, tekliflerini, en kârlı rotalarını, filo ve operasyon analizleri ve çevresel performanslarının izlenmesi gibi birçok işlevi sistem üzerinden görebilir ve yönlendirebilirler."
+    },
+    "items": [
+      {
+        "title": "Gemi Taşımacılığı",
+        "description": "Deniz yolu ile güvenilir ve ekonomik gemi taşımacılığı hizmetleri sunuyoruz."
+      },
+      {
+        "title": "Karayolu Taşımacılığı",
+        "description": "Karayolu ile hızlı ve güvenilir taşımacılık çözümleri sağlıyoruz."
+      }
+    ],
+    "moreInfo": "Detaylı Bilgi"
+  },
+  "contact": {
+    "title": "Bizimle İletişime Geçin",
+    "subtitle": "İletişim",
+    "description": "Sorularınız, önerileriniz veya taşımacılık ihtiyaçlarınız için bizimle iletişime geçebilirsiniz.",
+    "phone": "Telefon",
+    "email": "E-posta",
+    "address": "Adres",
+    "sendMessage": "Mesaj Gönder",
+    "form": {
+      "firstName": "İsim",
+      "lastName": "Soyisim",
+      "email": "E-posta",
+      "phone": "Telefon",
+      "message": "Mesaj",
+      "submit": "Gönder"
+    }
+  },
+  "footer": {
+    "description": "Taşımacıları ve taşıma hizmetine ihtiyaç duyanları birleştiren, ekolojik taşımacılığı destekleyen platform.",
+    "quickLinks": "Hızlı Erişim",
+    "services": "Hizmetlerimiz",
+
+    "privacyPolicy": "Gizlilik Politikası",
+    "termsOfUse": "Kullanım Koşulları",
+    "pdpl": "KVKK",
+
+    "copyright": "Tüm hakları saklıdır",
+    "terms": "Kullanım Koşulları",
+    "privacy": "Gizlilik Politikası",
+    "contact": "İletişim"
+
+  },
+  "dashboard": {
+    "layout": {
+      "admin": "Yönetici",
+      "sender": "Gönderici",
+      "carrier": "Taşıyıcı",
+      "broker": "Aracı",
+      "footerText": "Tüm hakları saklıdır."
+    },
+    "sidebar": {
+      "home": "Ana Sayfa",
+      "users": "Kullanıcılar",
+      "analytics": "Analitik",
+      "settings": "Ayarlar",
+      "myLoads": "Yüklerim",
+      "messages": "Mesajlar",
+      "shipPortfolio": "Gemi Portföyü",
+      "offers": "Tekliflerim ve Yüklerim",
+      "senderoffers" : "Gelen Teklifler",
+      "profile": "Profilim",
+      "availableLoads": "Bekleyen Yükler",
+      "environmental": "Çevresel Etki",
+      "completed": "Tamamlananlar",
+      "deals": "Anlaşmalar",
+      "brokerages": "Aracılık İşlemleri",
+      "commissions": "Alınan Ödemeler",
+      "paymentHistory": "Ödeme Geçmişi"
+    },
+    "page": {
+      "title": "Dashboard",
+      "loading": "Yükleniyor...",
+      "adminDashboard": "BURASI ADMİN DASHBOARD",
+      "senderDashboard": "BURASI GÖNDERİCİ DASHBOARD",
+      "carrierDashboard": "BURASI TAŞIYICI DASHBOARD",
+      "brokerDashboard": "BURASI ARACI DASHBOARD",
+      "greeting": "Merhaba"
+    },
+    "protectedRoute": {
+      "loading": "Yükleniyor...",
+      "accessDenied": "Erişim reddedildi"
+    }
+  },
+  "adminPage": {
+    "title": "Yönetici Paneli",
+    "welcome": "Yönetici paneline hoş geldiniz",
+    "description": "Burada kullanıcıları, yükleri ve sistem ayarlarını yönetebilirsiniz.",
+    "userManagement": "Kullanıcı Yönetimi",
+    "loadManagement": "Yük Yönetimi",
+    "systemSettings": "Sistem Ayarları",
+    "statistics": "İstatistikler",
+    "totalUsers": "Toplam Kullanıcı",
+    "activeSenders": "Aktif Göndericiler",
+    "activeCarriers": "Aktif Taşıyıcılar",
+    "totalLoads": "Toplam Yük",
+    "pendingLoads": "Bekleyen Yükler",
+    "completedLoads": "Tamamlanan Yükler"
+  },
+  "senderProfile": {
+    "title": "Gönderici Profilim",
+    "save": "Profili Kaydet",
+    "saving": "Kaydediliyor...",
+    "loading": "Profil yükleniyor...",
+    "saved": "Profil başarıyla kaydedildi!",
+    "error": "Profil kaydedilirken hata oluştu",
+    "userNotFound": "Kullanıcı bilgileri bulunamadı",
+    "userType": {
+      "title": "Kullanıcı Tipi",
+      "individual": "Bireysel",
+      "company": "Firma"
+    },
+    "companyInfo": {
+      "title": "Firma Bilgileri",
+      "companyName": "Firma Adı",
+      "companyNamePlaceholder": "Firma adınızı girin",
+      "companyNameRequired": "Firma Adı *",
+      "productionTypes": "Üretim Türleri",
+      "productionTypesPlaceholder": "Üretim türü seçin",
+      "certificates": "Sertifikalar",
+      "certificatesPlaceholder": "Sertifika seçin",
+      "certificateFiles": "Sertifika Dosyaları",
+      "selectFile": "Dosya Seç"
+    },
+    "contactInfo": {
+      "title": "İletişim Bilgileri",
+      "phone": "Telefon",
+      "phonePlaceholder": "Telefon numaranızı girin",
+      "email": "E-posta",
+      "emailPlaceholder": "E-posta adresinizi girin"
+    },
+    "billingInfo": {
+      "title": "Fatura Bilgisi (Opsiyonel)",
+      "placeholder": "Fatura bilgilerinizi girin"
+    }
+  },
+  "loads": {
+    "title": "Yüklerim",
+    "description": "Yüklerinizi yönetin ve yeni yük ekleyin",
+    "newLoad": "Yeni Yük Ekle",
+    "loading": "Yükler yükleniyor...",
+    "searchPlaceholder": "Yük ara...",
+    "noResults": "Arama kriterlerinize uygun yük bulunamadı",
+    "noLoads": "Henüz hiç yüğünüz yok",
+    "tryDifferentFilter": "Farklı arama kriterleri deneyin veya filtreleri temizleyin",
+    "createFirstLoad": "İlk yüğünüzü oluşturmak için aşağıdaki butona tıklayın",
+    "resultsCount": "yük bulundu",
+    "totalCount": "toplam",
+    "clickForDetails": "Detaylar için tıklayın",
+    "createdAt": "Oluşturulma",
+    "pickup": "YÜKLEME",
+    "delivery": "TESLİMAT",
+    "insured": "Sigortalı",
+    "table": {
+      "name": "İsim",
+      "weight": "Ağırlık",
+      "pickup": "Yükleme",
+      "delivery": "Teslimat",
+      "date": "Tarih",
+      "status": "Durum",
+      "actions": "İşlemler"
+    },
+    "filters": {
+      "all": "Tümü",
+      "pending": "Bekleyen",
+      "assigned": "Atanmış",
+      "inTransit": "Taşınıyor",
+      "delivered": "Teslim Edildi",
+      "completed": "Tamamlandı"
+    },
+    "status": {
+      "pending": "Bekleyen",
+      "assigned": "Atanmış",
+      "in_transit": "Taşınıyor",
+      "delivered": "Teslim Edildi",
+      "completed": "Tamamlandı",
+      "active": "Aktif"
+    },
+    "units": {
+      "kg": "kg",
+      "ton": "ton",
+      "co2": "ton CO₂"
+    },
+    "details": {
+      "basicInfo": "Temel Bilgiler",
+      "goodsType": "Mal Türü",
+      "weight": "Ağırlık",
+      "loadingDate": "Yükleme Tarihi",
+      "deliveryDate": "Teslimat Tarihi",
+      "addresses": "Adresler",
+      "pickupAddress": "Yükleme Adresi",
+      "deliveryAddress": "Teslimat Adresi",
+      "additionalInfo": "Ek Bilgiler",
+      "insurance": "Sigorta",
+      "insured": "Sigortalı",
+      "notInsured": "Sigortasız",
+      "carbonFootprint": "Karbon Ayak İzi",
+      "completionStatus": "Tamamlanma Durumu",
+      "completed": "Tamamlandı",
+      "inProgress": "Devam Ediyor",
+      "description": "Açıklama",
+      "timestamps": "Zaman Bilgileri",
+      "createdAt": "Oluşturulma Tarihi",
+      "updatedAt": "Güncellenme Tarihi"
+    }
+  },
+  "carrierPage": {
+    "title": "Taşıyıcı Paneli",
+    "welcome": "Taşıyıcı panelinize hoş geldiniz",
+    "description": "Mevcut yükleri görüntüleyin, teklif verin ve aktif taşımalarınızı takip edin.",
+    "availableLoads": "Mevcut Yükler",
+    "myDeliveries": "Taşımalarım",
+    "schedule": "Program",
+    "vehicleManagement": "Araç Yönetimi",
+    "statistics": "İstatistikler",
+    "activeDeliveries": "Aktif Taşımalar",
+    "completedDeliveries": "Tamamlanan Taşımalar",
+    "totalDistance": "Toplam Mesafe",
+    "totalEarnings": "Toplam Kazanç"
+  },
+  "senderPage": {
+    "title": "Gönderici Paneli",
+    "description": "Yük gönderme işlemlerinizi yönetin ve takip edin",
+    "createNewLoad": "Yeni Yük Oluştur",
+    "myLoads": "Yüklerim",
+    "pendingOffers": "Bekleyen Teklifler",
+    "activeShipments": "Aktif Gönderiler",
+    "loadHistory": "Yük Geçmişi",
+    "statistics": "İstatistikler",
+    "totalLoads": "Toplam Yükler",
+    "completedLoads": "Tamamlanan Yükler",
+    "pendingLoads": "Bekleyen Yükler",
+    "avgCarbonSaved": "Ortalama Karbon Tasarrufu"
+  },
+  "carrierProfile": {
+    "title": "Taşıyıcı Profilim",
+    "save": "Profili Kaydet",
+    "saving": "Kaydediliyor...",
+    "loading": "Profil yükleniyor...",
+    "saved": "Profil başarıyla kaydedildi!",
+    "error": "Profil kaydedilirken hata oluştu",
+    "userNotFound": "Kullanıcı bilgileri bulunamadı",
+    "description": "Profil bilgilerinizi ve araçlarınızı yönetin",
+
+    "userType": {
+      "title": "Hesap Türü",
+      "individual": "Bireysel",
+      "company": "Firma"
+    },
+
+    "basicInfo": {
+      "title": "Temel Bilgiler",
+      "nameIndividual": "Ad Soyad",
+      "nameCompany": "Firma Adı",
+      "nameRequired": "zorunludur",
+      "namePlaceholder": "Adınızı ve soyadınızı girin",
+      "companyNamePlaceholder": "Firma adınızı girin",
+      "taxNumber": "Vergi Numarası (Opsiyonel)",
+      "taxNumberPlaceholder": "Vergi numaranızı girin",
+      "iban": "IBAN",
+      "ibanPlaceholder": "TR00 0000 0000 0000 0000 0000 00",
+      "driverLicense": "Ehliyet",
+      "driverLicensePlaceholder": "Ehliyet sınıfınızı girin (örn: B, C, CE)"
+    },
+
+    "contactInfo": {
+      "title": "İletişim Bilgileri",
+      "phone": "Telefon",
+      "phonePlaceholder": "Telefon numaranızı girin",
+      "email": "E-posta",
+      "emailPlaceholder": "E-posta adresinizi girin"
+    },
+
+    "ecoFriendly": {
+      "title": "Çevre Dostu Taşımacılık",
+      "question": "Araç Çevre Dostu mu?",
+      "description": "Bu seçenek profilinizde ve tekliflerinizde görünecektir",
+      "certified": "✅ Çevre Dostu Taşıyıcı",
+      "certifiedDescription": "Bu profil çevre dostu taşımacılık kategorisinde görünecektir"
+    },
+
+    "vehicles": {
+      "title": "Araçlarım",
+      "count": "araç",
+      "add": "Araç Ekle",
+      "edit": "Araç Düzenle",
+      "delete": "Aracı Sil",
+      "deleteConfirm": "Bu aracı silmek istediğinizden emin misiniz?",
+      "noVehicles": "Henüz araç eklenmemiş",
+      "noVehiclesDescription": "İlk aracınızı eklemek için yukarıdaki butona tıklayın",
+      "addNew": "Yeni Araç Ekle",
+      "update": "Güncelle",
+      "cancel": "İptal",
+      "save": "Araç Ekle",
+      "added": "Araç başarıyla eklendi!",
+      "updated": "Araç başarıyla güncellendi!",
+      "deleted": "Araç başarıyla silindi!",
+      "addError": "Araç eklenemedi",
+      "updateError": "Araç güncellenemedi",
+      "deleteError": "Araç silinemedi",
+      "requiredFields": "Plaka, araç tipi ve sürücü adı zorunludur",
+      "saveProfileFirst": "Önce profili kaydetmelisiniz",
+
+      "form": {
+        "plateNumber": "Plaka Numarası",
+        "plateNumberPlaceholder": "34 ABC 123",
+        "plateNumberRequired": "Plaka Numarası *",
+        "type": "Araç Tipi",
+        "typePlaceholder": "Araç tipini seçin",
+        "typeRequired": "Araç Tipi *",
+        "driverName": "Sürücü Adı",
+        "driverNamePlaceholder": "Sürücü adını girin",
+        "driverNameRequired": "Sürücü Adı *",
+        "carryingCapacity": "Taşıma Kapasitesi (ton)",
+        "carryingCapacityPlaceholder": "0.0",
+        "inspectionDate": "Muayene Tarihi",
+        "ecoCertified": "Çevre Dostu Araç",
+        "ecoCertifiedDescription": "Bu araç çevre dostu sertifikasına sahip mi?",
+        "insuranceStatus": "Sigorta Durumu",
+        "insuranceStatusDescription": "Aracın sigortası mevcut mu?"
+      },
+
+      "details": {
+        "driver": "Sürücü:",
+        "inspection": "Muayene:",
+        "insurance": "Sigorta:",
+        "status": "Durum:",
+        "insuranceYes": "✅ Var",
+        "insuranceNo": "❌ Yok",
+        "active": "Aktif",
+        "inactive": "Pasif",
+        "ecoFriendlyBadge": "Çevre Dostu"
+      }
+    }
+  },
+  "brokerPage": {
+    "title": "Aracı Paneli",
+    "welcome": "Aracı panelinize hoş geldiniz",
+    "description": "Göndericiler ve taşıyıcılar arasında aracılık yapın, anlaşmaları yönetin ve komisyonlarınızı takip edin.",
+    "availableLoads": {
+      "title": "Açık Yük Talepleri",
+      "subtitle": "Teklif verebileceğiniz açık yükleri görüntüleyin ve değerlendirin",
+      "searchPlaceholder": "Mal türü, şirket adı, konum ile arama yapın...",
+      "filters": "Filtreler",
+      "allTypes": "Tüm türler",
+      "insurance": "Sigorta Durumu",
+      "all": "Tümü",
+      "insured": "Sigortalı",
+      "notInsured": "Sigortasız",
+      "ecoTransport": "Çevreci Taşıma",
+      "ecoRequested": "Çevreci talep edilen",
+      "standard": "Standart",
+      "sorting": "Sıralama",
+      "newest": "En yeni",
+      "oldest": "En eski",
+      "loadingDateNear": "Yükleme tarihi (yakın)",
+      "loadingDateFar": "Yükleme tarihi (uzak)",
+      "priceHigh": "Fiyat (yüksek)",
+      "priceLow": "Fiyat (düşük)",
+      "weightHeavy": "Ağırlık (ağır)",
+      "weightLight": "Ağırlık (hafif)",
+      "refresh": "Yenile",
+      "noLoads": "Henüz açık yük bulunamadı",
+      "noLoadsDesc": "Filtreleri değiştirerek farklı yükler arayabilirsiniz",
+      "estimatedPrice": "Tahmini Fiyat",
+      "viewDetails": "Detay",
+      "makeOffer": "Teklif Ver",
+      "daysLeft": "gün kaldı",
+      "previous": "Önceki",
+      "next": "Sonraki"
+    },
+    "activeDeals": "Aktif Anlaşmalar",
+    "pendingDeals": "Bekleyen Anlaşmalar",
+    "statistics": "İstatistikler",
+    "createNewDeal": "Yeni Anlaşma Oluştur",
+    "totalDeals": "Toplam Anlaşma",
+    "ecoFriendlyDeals": "Çevre Dostu Anlaşmalar",
+    "totalCommission": "Toplam Komisyon",
+    "pendingCommission": "Bekleyen Komisyon",
+    "dealHistory": "Anlaşma Geçmişi",
+    "topCarriers": "En İyi Taşıyıcılar",
+    "topSenders": "En İyi Göndericiler"
+  },
+  "auth": {
+    "orContinueWith" : "veya",
+    "login": "Giriş Yap",
+    "signup": "Kayıt Ol",
+    "email": "E-posta",
+    "password": "Şifre",
+    "confirmPassword": "Şifreyi Onayla",
+    "firstName": "Ad",
+    "lastName": "Soyad",
+    "phone": "Telefon",
+    "forgotPassword": "Şifrenizi mi unuttunuz?",
+    "resetPassword": "Şifreyi Sıfırla",
+    "sendResetLink": "Sıfırlama Linkini Gönder",
+    "backToLogin": "Girişe Dön",
+    "processing": "İşleniyor...",
+    "loggingIn": "Giriş yapılıyor...",
+    "signingUp": "Kayıt olunuyor...",
+    "accountType": "Hesap Türü",
+    "sender": "Gönderici",
+    "carrier": "Taşıyıcı",
+    "broker": "Aracı",
+    "senderInfo": "Gönderici Bilgileri",
+    "carrierInfo": "Taşıyıcı Bilgileri",
+    "brokerInfo": "Aracı Bilgileri",
+    "welcomeBack": "Tekrar Hoş Geldiniz!",
+    "loginOrSignup": "Devam etmek için giriş yapın veya kayıt olun.",
+    "resetLinkSent": "Şifre sıfırlama bağlantısı gönderildi!",
+    "resetInstructions": "Lütfen e-postanızı kontrol edin ve şifrenizi sıfırlamak için bağlantıyı takip edin.",
+    "resetPasswordDescription": "E-posta adresinizi girin, şifrenizi sıfırlamanız için size bir bağlantı gönderelim.",
+    "ecoFriendlyTransport": "Çevre Dostu Taşımacılık",
+    "platformDescription": "Transyük ile karbon ayak izinizi azaltın ve sürdürülebilir lojistik çözümlerine katkıda bulunun.",
+    "orContinueWith": "veya devam edin",
+
+    "errors": {
+      "resetFailed": "Şifre sıfırlama başarısız oldu",
+      "emailRequired": "E-posta zorunludur",
+      "emailInvalid": "Lütfen geçerli bir e-posta adresi girin",
+      "passwordRequired": "Şifre zorunludur",
+      "passwordLength": "Şifre en az 8 karakterden oluşmalıdır",
+      "confirmPasswordRequired": "Lütfen şifrenizi onaylayın",
+      "passwordsNotMatch": "Şifreler eşleşmiyor",
+      "firstNameRequired": "Ad zorunludur",
+      "lastNameRequired": "Soyad zorunludur",
+      "verificationRequired": "E-posta doğrulama gerekli",
+      "accountNotVerified": "Hesabınız doğrulanmamış. Lütfen e-posta adresinize gönderilen doğrulama kodunu kullanın."
+    },
+
+    "smsVerification": {
+      "title": "Telefon Numaranızı Doğrulayın",
+      "description": "Telefonunuza gönderilen 6 haneli doğrulama kodunu girin",
+      "enterSixDigits": "Lütfen 6 haneli kodu girin",
+      "verify": "Doğrula",
+      "verifying": "Doğrulanıyor...",
+      "cancel": "İptal",
+      "resendCode": "Kodu Yeniden Gönder",
+      "success": "Telefon Numaranız Başarıyla Doğrulandı!",
+      "successMessage": "Telefon numaranız doğrulandı, yönlendiriliyorsunuz...",
+      "loginSuccess": "Giriş Yapılıyor...",
+      "redirectingMessage": "Dashboard'a yönlendiriliyorsunuz...",
+      "incorrectCode": "Hatalı doğrulama kodu. Lütfen tekrar deneyin.",
+      "verificationFailed": "Doğrulama başarısız oldu. Lütfen tekrar deneyin.",
+      "codeExpired": "Doğrulama kodunun süresi doldu. Lütfen yeni bir kod isteyin.",
+      "resendSuccess": "Yeni bir doğrulama kodu gönderildi.",
+      "resendFailed": "Yeni kod gönderilirken bir hata oluştu. Lütfen tekrar deneyin.",
+      "timeLimitMessage": "Kodun geçerlilik süresi",
+      "timeExpired": "Kodun süresi doldu",
+      "timeLeft": "Kalan süre"
+    },
+    "emailVerification": {
+      "title": "E-posta Adresinizi Doğrulayın",
+      "description": "Lütfen e-posta adresinize gönderilen 6 haneli doğrulama kodunu girin.",
+      "enterSixDigits": "Lütfen 6 haneli kodu girin",
+      "verify": "Doğrula",
+      "verifying": "Doğrulanıyor...",
+      "cancel": "İptal",
+      "resendCode": "Kodu Yeniden Gönder",
+      "success": "E-posta Adresiniz Başarıyla Doğrulandı!",
+      "successMessage": "E-posta adresiniz doğrulandı, yönlendiriliyorsunuz...",
+      "loginSuccess": "Giriş Yapılıyor...",
+      "redirectingMessage": "Dashboard'a yönlendiriliyorsunuz...",
+      "incorrectCode": "Hatalı doğrulama kodu. Lütfen tekrar deneyin.",
+      "verificationFailed": "Doğrulama başarısız oldu. Lütfen tekrar deneyin.",
+      "codeExpired": "Doğrulama kodunun süresi doldu. Lütfen yeni bir kod isteyin.",
+      "resendSuccess": "Yeni bir doğrulama kodu gönderildi.",
+      "resendFailed": "Yeni kod gönderilirken bir hata oluştu. Lütfen tekrar deneyin.",
+      "timeLimitMessage": "Kodun geçerlilik süresi",
+      "timeExpired": "Kodun süresi doldu",
+      "timeLeft": "Kalan süre"
+    }
+  },
+  "newLoad": {
+    "title": "Yeni Yük Ekle",
+    "description": "Yük bilgilerini girin ve taşıyıcı aramaya başlayın",
+    "loading": "Veriler yükleniyor...",
+    "searchGoodsType": "Mal türü ara...",
+    "noGoodsTypeFound": "Aradığınız mal türü bulunamadı",
+    "packagingRecommendations": "Paketleme Önerileri",
+    "sections": {
+      "basicInfo": "Temel Bilgiler",
+      "addresses": "Adres Bilgileri",
+      "dates": "Tarih Bilgileri",
+      "insurance": "Sigorta",
+      "carbonFootprint": "Karbon Ayak İzi"
+    },
+    "fields": {
+      "title": "Yük Başlığı",
+      "goodsType": "Mal Türü",
+      "weight": "Net Ağırlık",
+      "loadingAddress": "Yükleme Adresi",
+      "deliveryAddress": "Teslimat Adresi",
+      "loadingDate": "Yükleme Tarihi",
+      "deliveryDate": "Teslimat Tarihi",
+      "description": "Açıklama",
+      "insuranceRequested": "Sigorta Talep Ediyorum"
+    },
+    "placeholders": {
+      "title": "Örn: Elektronik Cihaz Sevkiyatı",
+      "goodsType": "Mal türü seçin",
+      "weight": "Ağırlığı kilogram cinsinden girin",
+      "loadingAddress": "Yükleme yapılacak tam adres",
+      "deliveryAddress": "Teslim edilecek tam adres",
+      "description": "Yük hakkında ek bilgiler, özel gereksinimler..."
+    },
+    "validation": {
+      "titleRequired": "Yük başlığı zorunludur",
+      "goodsTypeRequired": "Mal türü seçimi zorunludur",
+      "weightRequired": "Ağırlık bilgisi zorunludur",
+      "weightMin": "Ağırlık 0'dan büyük olmalıdır",
+      "loadingAddressRequired": "Yükleme adresi zorunludur",
+      "deliveryAddressRequired": "Teslimat adresi zorunludur",
+      "loadingDateRequired": "Yükleme tarihi zorunludur",
+      "deliveryDateRequired": "Teslimat tarihi zorunludur",
+      "dateNotPast": "Tarih bugünden önce olamaz",
+      "deliveryAfterLoading": "Teslimat tarihi yükleme tarihinden sonra olmalıdır",
+      "insurancePolicyRequired": "Sigorta talep ediyorsanız poliçe seçimi zorunludur"
+    },
+    "recommendations": {
+      "coldChain": "Soğuk zincir",
+      "moistureProtection": "Nem koruması",
+      "expiryTracking": "SKT takibi",
+      "antiStatic": "Antistatik",
+      "vibrationProtection": "Titreşim koruması",
+      "adrCertificate": "ADR sertifikası",
+      "specialPackaging": "Özel ambalaj",
+      "safetyLabels": "Güvenlik etiketleri",
+      "wrinkleProtection": "Kırışma koruması",
+      "heavyLoad": "Ağır yük",
+      "shockResistant": "Darbe dayanıklı",
+      "standard": "Standart paketleme"
+    },
+    "insurance": {
+      "selectPolicy": "Sigorta Poliçesi Seçin",
+      "optionsAvailable": "seçenek mevcut",
+      "noPolicies": "Sigorta Poliçesi Bulunamadı",
+      "noPoliciesDescription": "Şu anda mevcut sigorta poliçesi bulunmamaktadır",
+      "recommended": "Önerilen",
+      "price": "Fiyat",
+      "coverage": "Teminat",
+      "provider": "Şirket",
+      "duration": "Süre",
+      "features": "Özellikler",
+      "selectedPolicy": "Seçilen Poliçe",
+      "totalCost": "Toplam Maliyet"
+    },
+    "success": {
+      "created": "Yük başarıyla oluşturuldu! Yönlendiriliyorsunuz..."
+    },
+    "errors": {
+      "loadingData": "Veriler yüklenirken hata oluştu",
+      "userNotFound": "Kullanıcı bilgileri bulunamadı",
+      "createFailed": "Yük oluşturulurken hata oluştu"
+    },
+    "descriptionHelp": "Yük hakkında özel gereksinimler, dikkat edilmesi gereken noktalar gibi ek bilgiler ekleyebilirsiniz.",
+    "insuranceDescription": "Yükünüz için sigorta koruması talep edin. Hasar durumunda tazminat alabilirsiniz.",
+    "createLoad": "Yük Oluştur"
+  },
+  "carbonFootprint": {
+    "title": "Karbon Ayak İzi",
+    "estimated": "Tahmini değer",
+    "unit": "ton CO₂",
+    "calculating": "Hesaplanıyor...",
+    "low": "Düşük",
+    "high": "Yüksek",
+    "categories": {
+      "excellent": "Mükemmel",
+      "good": "İyi",
+      "moderate": "Orta",
+      "high": "Yüksek"
+    },
+    "treesEquivalent": "ağaç eşdeğeri",
+    "kmEquivalent": "km araç eşdeğeri",
+    "ecoTips": "Çevreci Öneriler",
+    "tips": {
+      "consolidateShipments": "Sevkiyatları birleştirin",
+      "chooseEcoVehicles": "Çevre dostu araçları tercih edin",
+      "optimizeRoutes": "Rotaları optimize edin",
+      "reducePackaging": "Ambalaj kullanımını azaltın",
+      "localSuppliers": "Yerel tedarikçileri tercih edin"
+    },
+    "calculationBased": "Hesaplama Temeli:",
+    "calculationNote": "Ağırlık ve tahmini mesafe üzerinden hesaplanmıştır. Gerçek değerler değişkenlik gösterebilir."
+  },
+  "common": {
+    "back": "Geri",
+    "save": "Kaydet",
+    "saving": "Kaydediliyor...",
+    "cancel": "İptal",
+    "continue": "Devam Et",
+    "required": "Zorunlu"
+  },
+  "shipPortfolio": {
+    "title": "Gemi Portföyü",
+    "description": "Gemi filonuzu yönetin ve takip edin",
+    "addNewShip": "Yeni Gemi Ekle",
+    "addFirstShip": "İlk Geminizi Ekleyin",
+    "searchPlaceholder": "Gemi ara...",
+    "noShipsFound": "Arama kriterlerinize uygun gemi bulunamadı",
+    "noShipsYet": "Henüz hiç geminiz yok",
+    "tryDifferentFilter": "Farklı arama kriterleri deneyin veya filtreleri temizleyin",
+    "createFirstShip": "İlk geminizi eklemek için aşağıdaki butona tıklayın",
+    "shipsShowing": "gemi gösteriliyor",
+    "totalShips": "toplam",
+    "clearFilters": "Filtreleri Temizle",
+    "loading": "Gemiler yükleniyor...",
+    "stats": {
+      "totalShips": "Toplam Gemi",
+      "available": "Müsait",
+      "ecoFriendly": "Çevreci",
+      "totalDWT": "Toplam DWT",
+      "averageAge": "Ort. Yaş",
+      "years": "yıl"
+    },
+    "filters": {
+      "title": "Arama ve Filtreler",
+      "shipType": "Gemi Tipi",
+      "all": "Tümü",
+      "ecoFriendly": "Çevreci",
+      "standard": "Standart",
+      "status": "Durum",
+      "available": "Müsait",
+      "busy": "Meşgul",
+      "minDWT": "Min DWT",
+      "maxDWT": "Max DWT"
+    },
+    "shipCard": {
+      "imo": "IMO",
+      "available": "Müsait",
+      "busy": "Meşgul",
+      "ecoFriendly": "Çevreci",
+      "dwt": "DWT",
+      "nextAvailable": "Müsait",
+      "viewDetails": "Detay",
+      "edit": "Düzenle"
+    }
+  }
+
+
+
+
+
+
+}
+

@@ -1,0 +1,684 @@
+{
+  "navbar": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "contact": "Contact",
+    "blog": "Blog",
+    "login": "Login / Register",
+    "logout": "Logout"
+  },
+  "hero": {
+    "mainTitle": "YOUR ACCESS POINT TO THE LOGISTICS ECOSYSTEM",
+    "subtitle": "Manage your shipment data, increase your efficiency",
+    "designedForYou": "Designed For You",
+    "designedDescription": "Carry out your shipping processes in an environmentally friendly and interactive way",
+    "title": "Ecological Transportation Solutions",
+    "description": "We connect carriers and those who need transport services. The right address for environmentally friendly, efficient and economical transportation.",
+    "getService": "Get Transport Service",
+    "joinAsCarrier": "Join As Carrier",
+    "joinAsBroker": "Join As Broker",
+    "activeCarrier": "Active Carrier",
+    "company": "Companies",
+    "carbonDecrease": "Carbon Decrease",
+    "safe": "100% Safe",
+    "ecofriendly": "Eco-Friendly",
+    "sustainable": "Sustainable"
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "About Us",
+    "description": "Transyük aims to provide efficient, transparent, reliable and environmentally friendly solutions in all dimensions of transportation by creating sustainable business flow models, providing qualified data sets that will benefit relevant parties in decision-making processes and developing technologies that will shape the future in this context.",
+    "platformValues": "The main values offered by the platform are; creating a transparent and reliable business environment in the context of sustainability in transportation activities, eliminating complex process management, laying the groundwork for the creation of multi-faceted collaborations, and maximizing resource use for a greener and bluer future.",
+    "differentiator": "At this point, what distinguishes us from our national and international competitors is that we provide the infrastructure that will enable commercial activities to be carried out with a holistic perspective by bringing together cargo owners and logistics service providers in the same ecosystem.",
+    "contribution": "How do we contribute to the transportation ecosystem? In addition to solutions that minimize time, cost and resource use; we create and support transportation activities that will enable open, fair, reliable and accessible process management.",
+    "mission": {
+      "title": "Mission",
+      "description": "To eliminate uncertainty and complexity encountered in logistics business flow processes, to lay the groundwork for transparent and questionable collaborations among all parties, and to maximize resource use for a sustainable future."
+    },
+    "vision": {
+      "title": "Vision",
+      "description": "To establish a holistic ecosystem that stands out with its reliable, transparent, innovative and environmentally friendly solutions within the scope of the sustainability principle in world trade, not just a system that meets the needs of the current time; but builds the trade standards of the future."
+    },
+    "team": {
+      "title": "Our Team",
+      "description": "The Transyük.com team is a versatile team that aims to shape the production and logistics world of tomorrow, far beyond being a team that meets today's needs."
+    }
+  },
+  "services": {
+    "title": "How Does It Work?",
+    "subtitle": "Our Services",
+    "description": "Meet our transportation services tailored to your needs.",
+    "userRoles": {
+      "sender": {
+        "title": "CARGO OWNER",
+        "description": "Create your loads and create your listing from the system according to the load characteristics. Evaluate the offers from carriers within the scope of your listing and finalize your agreement with the carrier you choose"
+      },
+      "seaCarrier": {
+        "title": "SEA CARRIER",
+        "description": "Select the appropriate ship type from your portfolio according to the cargo listing and communicate your offers regarding the process to the cargo owner"
+      },
+      "landCarrier": {
+        "title": "LAND CARRIER",
+        "description": "Select the appropriate vehicle from your portfolio according to the cargo listing and communicate your offers regarding the process to the cargo owner"
+      }
+    },
+    "howItWorks": {
+      "senderProcess": "Cargo owners define their loads by type, date, weight, address information, transportation type and additional descriptions if any, and post their loads to be displayed to carriers. They can evaluate incoming offers for the relevant load, see delivery information, upload necessary documents related to the process to the system, and operate many more functions through the system.",
+      "brokerProcess": "Ship Brokers initiate the negotiation process for the transportation operation by making offers with the appropriate ship type for loads posted by cargo owners within the scope of various metrics. Ship Brokers can operate many functions on the system such as brokerage performance, offers, best performing partners, market analysis and payment tracking.",
+      "carrierProcess": "Land Carriers initiate the negotiation process for the transportation activity or activities by selecting the appropriate vehicle for the loads posted by cargo owners. Land Carriers can view and direct many functions from the system such as transportation performance, offers, most profitable routes, fleet and operation analysis, and monitoring of environmental performance."
+    },
+    "items": [
+      {
+        "title": "Ship Transportation",
+        "description": "We provide reliable and economical ship transportation services by sea."
+      },
+      {
+        "title": "Road Transportation",
+        "description": "We provide fast and reliable road transportation solutions."
+      }
+    ],
+    "moreInfo": "More Information"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Contact",
+    "description": "You can contact us for your questions, suggestions or transportation needs.",
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address",
+    "sendMessage": "Send Message",
+    "form": {
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email",
+      "phone": "Phone",
+      "message": "Message",
+      "submit": "Send"
+    }
+  },
+  "footer": {
+    "description": "A platform that connects carriers and those who need transportation services, supporting ecological transportation.",
+    "quickLinks": "Quick Links",
+    "services": "Services",
+
+    "privacyPolicy": "Privacy Policy",
+    "termsOfUse": "Terms of Use",
+    "pdpl": "PDPL",
+
+    "copyright": "All rights reserved",
+    "terms": "Terms of Service",
+    "privacy": "Privacy Policy",
+    "contact": "Contact Us"
+  },
+  "dashboard": {
+      "layout": {
+        "admin": "Administrator",
+        "sender": "Sender",
+        "carrier": "Carrier",
+        "broker": "Broker",
+        "footerText": "All rights reserved."
+      },
+      "sidebar": {
+        "home": "Home",
+        "users": "Users",
+        "analytics": "Analytics",
+        "settings": "Settings",
+        "myLoads": "My Loads",
+        "offers": "Offers",
+        "profile": "My Profile",
+        "senderoffers" : "Incoming Offers",
+        "messages": "Messages",
+        "shipPortfolio": "Ship Portfolio",
+        "availableLoads": "Available Loads",
+        "completed": "Completed Deliveries",
+        "environmental": "Environmental Effect",
+        "deals": "Deals",
+        "brokerages": "Brokerages",
+        "commissions": "Commissions",
+        "paymentHistory": "Payment History"
+      },
+      "page": {
+        "title": "Dashboard",
+        "loading": "Loading...",
+        "adminDashboard": "ADMIN DASHBOARD",
+        "senderDashboard": "SENDER DASHBOARD",
+        "carrierDashboard": "CARRIER DASHBOARD",
+        "brokerDashboard": "BROKER DASHBOARD",
+        "greeting": "Hello"
+      },
+      "protectedRoute": {
+        "loading": "Loading...",
+        "accessDenied": "Access denied"
+      }
+    },
+  "adminPage": {
+      "title": "Admin Panel",
+      "welcome": "Welcome to the admin panel",
+      "description": "Here you can manage users, loads, and system settings.",
+      "userManagement": "User Management",
+      "loadManagement": "Load Management",
+      "systemSettings": "System Settings",
+      "statistics": "Statistics",
+      "totalUsers": "Total Users",
+      "activeSenders": "Active Senders",
+      "activeCarriers": "Active Carriers",
+      "totalLoads": "Total Loads",
+      "pendingLoads": "Pending Loads",
+      "completedLoads": "Completed Loads"
+    },
+  "senderProfile": {
+    "title": "My Sender Profile",
+    "save": "Save Profile",
+    "saving": "Saving...",
+    "loading": "Loading profile...",
+    "saved": "Profile saved successfully!",
+    "error": "Error saving profile",
+    "userNotFound": "User information not found",
+    "userType": {
+      "title": "User Type",
+      "individual": "Individual",
+      "company": "Company"
+    },
+    "companyInfo": {
+      "title": "Company Information",
+      "companyName": "Company Name",
+      "companyNamePlaceholder": "Enter your company name",
+      "companyNameRequired": "Company Name *",
+      "productionTypes": "Production Types",
+      "productionTypesPlaceholder": "Select production type",
+      "certificates": "Certificates",
+      "certificatesPlaceholder": "Select certificate",
+      "certificateFiles": "Certificate Files",
+      "selectFile": "Select File"
+    },
+    "contactInfo": {
+      "title": "Contact Information",
+      "phone": "Phone",
+      "phonePlaceholder": "Enter your phone number",
+      "email": "Email",
+      "emailPlaceholder": "Enter your email address"
+    },
+    "billingInfo": {
+      "title": "Billing Information (Optional)",
+      "placeholder": "Enter your billing information"
+    }
+  },
+  "loads": {
+    "title": "My Loads",
+    "description": "Manage your loads and add new ones",
+    "newLoad": "Add New Load",
+    "loading": "Loading loads...",
+    "searchPlaceholder": "Search loads...",
+    "noResults": "No loads found matching your search criteria",
+    "noLoads": "You don't have any loads yet",
+    "tryDifferentFilter": "Try different search criteria or clear filters",
+    "createFirstLoad": "Click the button below to create your first load",
+    "resultsCount": "loads found",
+    "totalCount": "total",
+    "clickForDetails": "Click for details",
+    "createdAt": "Created",
+    "pickup": "PICKUP",
+    "delivery": "DELIVERY",
+    "insured": "Insured",
+    "table": {
+      "name": "Name",
+      "weight": "Weight",
+      "pickup": "Pickup",
+      "delivery": "Delivery",
+      "date": "Date",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "filters": {
+      "all": "All",
+      "pending": "Pending",
+      "assigned": "Assigned",
+      "inTransit": "In Transit",
+      "delivered": "Delivered",
+      "completed": "Completed"
+    },
+    "status": {
+      "pending": "Pending",
+      "assigned": "Assigned",
+      "in_transit": "In Transit",
+      "delivered": "Delivered",
+      "completed": "Completed"
+    },
+    "units": {
+      "kg": "kg",
+      "ton": "ton",
+      "co2": "ton CO₂"
+    },
+    "details": {
+      "basicInfo": "Basic Information",
+      "goodsType": "Goods Type",
+      "weight": "Weight",
+      "loadingDate": "Loading Date",
+      "deliveryDate": "Delivery Date",
+      "addresses": "Addresses",
+      "pickupAddress": "Pickup Address",
+      "deliveryAddress": "Delivery Address",
+      "additionalInfo": "Additional Information",
+      "insurance": "Insurance",
+      "insured": "Insured",
+      "notInsured": "Not Insured",
+      "carbonFootprint": "Carbon Footprint",
+      "completionStatus": "Completion Status",
+      "completed": "Completed",
+      "inProgress": "In Progress",
+      "description": "Description",
+      "timestamps": "Timestamps",
+      "createdAt": "Created At",
+      "updatedAt": "Updated At"
+    }
+  },
+  "carrierPage": {
+      "title": "Carrier Panel",
+      "welcome": "Welcome to your carrier panel",
+      "description": "View available loads, make offers, and track your active deliveries.",
+      "availableLoads": "Available Loads",
+      "myDeliveries": "My Deliveries",
+      "schedule": "Schedule",
+      "vehicleManagement": "Vehicle Management",
+      "statistics": "Statistics",
+      "activeDeliveries": "Active Deliveries",
+      "completedDeliveries": "Completed Deliveries",
+      "totalDistance": "Total Distance",
+      "totalEarnings": "Total Earnings"
+    },
+  "carrierProfile": {
+    "title": "My Carrier Profile",
+    "save": "Save Profile",
+    "saving": "Saving...",
+    "loading": "Loading profile...",
+    "saved": "Profile saved successfully!",
+    "error": "Error saving profile",
+    "userNotFound": "User information not found",
+    "description": "Manage your profile information and vehicles",
+
+    "userType": {
+      "title": "Account Type",
+      "individual": "Individual",
+      "company": "Company"
+    },
+
+    "basicInfo": {
+      "title": "Basic Information",
+      "nameIndividual": "Full Name",
+      "nameCompany": "Company Name",
+      "nameRequired": "required",
+      "namePlaceholder": "Enter your full name",
+      "companyNamePlaceholder": "Enter your company name",
+      "taxNumber": "Tax Number (Optional)",
+      "taxNumberPlaceholder": "Enter your tax number",
+      "iban": "IBAN",
+      "ibanPlaceholder": "TR00 0000 0000 0000 0000 0000 00",
+      "driverLicense": "Driver's License",
+      "driverLicensePlaceholder": "Enter your license class (e.g: B, C, CE)"
+    },
+
+    "contactInfo": {
+      "title": "Contact Information",
+      "phone": "Phone",
+      "phonePlaceholder": "Enter your phone number",
+      "email": "Email",
+      "emailPlaceholder": "Enter your email address"
+    },
+
+    "ecoFriendly": {
+      "title": "Eco-Friendly Transportation",
+      "question": "Is Vehicle Eco-Friendly?",
+      "description": "This option will appear in your profile and offers",
+      "certified": "✅ Eco-Friendly Carrier",
+      "certifiedDescription": "This profile will appear in the eco-friendly transportation category"
+    },
+
+    "vehicles": {
+      "title": "My Vehicles",
+      "count": "vehicles",
+      "add": "Add Vehicle",
+      "edit": "Edit Vehicle",
+      "delete": "Delete Vehicle",
+      "deleteConfirm": "Are you sure you want to delete this vehicle?",
+      "noVehicles": "No vehicles added yet",
+      "noVehiclesDescription": "Click the button above to add your first vehicle",
+      "addNew": "Add New Vehicle",
+      "update": "Update",
+      "cancel": "Cancel",
+      "save": "Add Vehicle",
+      "added": "Vehicle added successfully!",
+      "updated": "Vehicle updated successfully!",
+      "deleted": "Vehicle deleted successfully!",
+      "addError": "Vehicle could not be added",
+      "updateError": "Vehicle could not be updated",
+      "deleteError": "Vehicle could not be deleted",
+      "requiredFields": "Plate number, vehicle type and driver name are required",
+      "saveProfileFirst": "You must save the profile first",
+
+      "form": {
+        "plateNumber": "Plate Number",
+        "plateNumberPlaceholder": "34 ABC 123",
+        "plateNumberRequired": "Plate Number *",
+        "type": "Vehicle Type",
+        "typePlaceholder": "Select vehicle type",
+        "typeRequired": "Vehicle Type *",
+        "driverName": "Driver Name",
+        "driverNamePlaceholder": "Enter driver name",
+        "driverNameRequired": "Driver Name *",
+        "carryingCapacity": "Carrying Capacity (tons)",
+        "carryingCapacityPlaceholder": "0.0",
+        "inspectionDate": "Inspection Date",
+        "ecoCertified": "Eco-Friendly Vehicle",
+        "ecoCertifiedDescription": "Does this vehicle have eco-friendly certification?",
+        "insuranceStatus": "Insurance Status",
+        "insuranceStatusDescription": "Does the vehicle have insurance?"
+      },
+
+      "details": {
+        "driver": "Driver:",
+        "inspection": "Inspection:",
+        "insurance": "Insurance:",
+        "status": "Status:",
+        "insuranceYes": "✅ Yes",
+        "insuranceNo": "❌ No",
+        "active": "Active",
+        "inactive": "Inactive",
+        "ecoFriendlyBadge": "Eco-Friendly"
+      }
+    }
+  },
+  "brokerPage": {
+    "title": "Broker Panel",
+    "welcome": "Welcome to your broker panel",
+    "description": "Broker between senders and carriers, manage deals and track your commissions.",
+    "availableLoads": {
+      "title": "Available Load Requests",
+      "subtitle": "View and evaluate available loads you can bid on",
+      "searchPlaceholder": "Search by goods type, company name, location...",
+      "filters": "Filters",
+      "allTypes": "All types",
+      "insurance": "Insurance Status",
+      "all": "All",
+      "insured": "Insured",
+      "notInsured": "Not Insured",
+      "ecoTransport": "Eco Transport",
+      "ecoRequested": "Eco transport requested",
+      "standard": "Standard",
+      "sorting": "Sorting",
+      "newest": "Newest",
+      "oldest": "Oldest",
+      "loadingDateNear": "Loading date (near)",
+      "loadingDateFar": "Loading date (far)",
+      "priceHigh": "Price (high)",
+      "priceLow": "Price (low)",
+      "weightHeavy": "Weight (heavy)",
+      "weightLight": "Weight (light)",
+      "refresh": "Refresh",
+      "noLoads": "No available loads found",
+      "noLoadsDesc": "You can search for different loads by changing the filters",
+      "estimatedPrice": "Estimated Price",
+      "viewDetails": "Details",
+      "makeOffer": "Make Offer",
+      "daysLeft": "days left",
+      "previous": "Previous",
+      "next": "Next"
+    },
+    "activeDeals": "Active Deals",
+    "pendingDeals": "Pending Deals",
+    "statistics": "Statistics",
+    "createNewDeal": "Create New Deal",
+    "totalDeals": "Total Deals",
+    "ecoFriendlyDeals": "Eco-Friendly Deals",
+    "totalCommission": "Total Commission",
+    "pendingCommission": "Pending Commission",
+    "dealHistory": "Deal History",
+    "topCarriers": "Top Carriers",
+    "topSenders": "Top Senders"
+  },
+  "auth": {
+    "orContinueWith" : "or continue with",
+    "login": "Login",
+    "signup": "Sign Up",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "phone": "Phone",
+    "forgotPassword": "Forgot Password?",
+    "resetPassword": "Reset Password",
+    "sendResetLink": "Send Reset Link",
+    "backToLogin": "Back to Login",
+    "processing": "Processing...",
+    "loggingIn": "Logging in...",
+    "signingUp": "Signing up...",
+    "accountType": "Account Type",
+    "sender": "Sender",
+    "carrier": "Carrier",
+    "broker": "Broker",
+    "senderInfo": "Sender Information",
+    "carrierInfo": "Carrier Information",
+    "brokerInfo": "Broker Information",
+    "welcomeBack": "Welcome Back!",
+    "loginOrSignup": "Please login or sign up to continue.",
+    "resetLinkSent": "Password reset link sent!",
+    "resetInstructions": "Please check your email and follow the link to reset your password.",
+    "resetPasswordDescription": "Enter your email address and we'll send you a link to reset your password.",
+    "ecoFriendlyTransport": "Eco-Friendly Transportation",
+    "platformDescription": "Reduce your carbon footprint and contribute to sustainable logistics solutions with EkoTaşıma.",
+
+    "errors": {
+      "resetFailed": "Password reset failed",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Please enter a valid email",
+      "passwordRequired": "Password is required",
+      "passwordLength": "Password must be at least 8 characters",
+      "confirmPasswordRequired": "Please confirm your password",
+      "passwordsNotMatch": "Passwords don't match",
+      "firstNameRequired": "First name is required",
+      "lastNameRequired": "Last name is required",
+      "verificationRequired": "Email verification required",
+      "accountNotVerified": "Your account is not verified. Please use the verification code sent to your email."
+    },
+    "emailVerification": {
+      "title": "Verify Your Email Address",
+      "description": "Please enter the 6-digit verification code sent to your email address.",
+      "enterSixDigits": "Please enter the 6-digit code",
+      "verify": "Verify",
+      "verifying": "Verifying...",
+      "cancel": "Cancel",
+      "resendCode": "Resend Code",
+      "timeLeft" : "Remaining Time ",
+      "success": "Your Email Address Has Been Successfully Verified!",
+      "successMessage": "Your email has been verified, redirecting you...",
+      "loginSuccess": "Logging in...",
+      "redirectingMessage": "Redirecting you to the dashboard...",
+      "incorrectCode": "Incorrect verification code. Please try again.",
+      "verificationFailed": "Verification failed. Please try again.",
+      "codeExpired": "Verification code has expired. Please request a new code.",
+      "resendSuccess": "A new verification code has been sent.",
+      "resendFailed": "An error occurred while sending a new code. Please try again.",
+      "timeLimitMessage": "Code valid for",
+      "timeExpired": "Code expired",
+      "tips": {
+        "title": "Tips for receiving the verification code:",
+        "sentWithin": "The email is sent within <strong>a few minutes</strong>",
+        "checkSpam": "Be sure to check your <strong>spam/junk</strong> folder",
+        "ensureCorrect": "Ensure you've entered your email address correctly",
+        "refreshInbox": "Refresh your inbox"
+      }
+    }
+
+
+  },
+  "newLoad": {
+    "title": "Add New Load",
+    "description": "Enter load information and start searching for carriers",
+    "loading": "Loading data...",
+    "searchGoodsType": "Search goods type...",
+    "noGoodsTypeFound": "No goods type found",
+    "packagingRecommendations": "Packaging Recommendations",
+    "sections": {
+      "basicInfo": "Basic Information",
+      "addresses": "Address Information",
+      "dates": "Date Information",
+      "insurance": "Insurance",
+      "carbonFootprint": "Carbon Footprint"
+    },
+    "fields": {
+      "title": "Load Title",
+      "goodsType": "Goods Type",
+      "weight": "Net Weight",
+      "loadingAddress": "Loading Address",
+      "deliveryAddress": "Delivery Address",
+      "loadingDate": "Loading Date",
+      "deliveryDate": "Delivery Date",
+      "description": "Description",
+      "insuranceRequested": "Request Insurance"
+    },
+    "placeholders": {
+      "title": "E.g: Electronic Device Shipment",
+      "goodsType": "Select goods type",
+      "weight": "Enter weight in kilograms",
+      "loadingAddress": "Complete loading address",
+      "deliveryAddress": "Complete delivery address",
+      "description": "Additional information about the load, special requirements..."
+    },
+    "validation": {
+      "titleRequired": "Load title is required",
+      "goodsTypeRequired": "Goods type selection is required",
+      "weightRequired": "Weight information is required",
+      "weightMin": "Weight must be greater than 0",
+      "loadingAddressRequired": "Loading address is required",
+      "deliveryAddressRequired": "Delivery address is required",
+      "loadingDateRequired": "Loading date is required",
+      "deliveryDateRequired": "Delivery date is required",
+      "dateNotPast": "Date cannot be in the past",
+      "deliveryAfterLoading": "Delivery date must be after loading date",
+      "insurancePolicyRequired": "If requesting insurance, policy selection is required"
+    },
+    "recommendations": {
+      "coldChain": "Cold chain",
+      "moistureProtection": "Moisture protection",
+      "expiryTracking": "Expiry tracking",
+      "antiStatic": "Anti-static",
+      "vibrationProtection": "Vibration protection",
+      "adrCertificate": "ADR certificate",
+      "specialPackaging": "Special packaging",
+      "safetyLabels": "Safety labels",
+      "wrinkleProtection": "Wrinkle protection",
+      "heavyLoad": "Heavy load",
+      "shockResistant": "Shock resistant",
+      "standard": "Standard packaging"
+    },
+    "insurance": {
+      "selectPolicy": "Select Insurance Policy",
+      "optionsAvailable": "options available",
+      "noPolicies": "No Insurance Policies Found",
+      "noPoliciesDescription": "No insurance policies are currently available",
+      "recommended": "Recommended",
+      "price": "Price",
+      "coverage": "Coverage",
+      "provider": "Provider",
+      "duration": "Duration",
+      "features": "Features",
+      "selectedPolicy": "Selected Policy",
+      "totalCost": "Total Cost"
+    },
+    "success": {
+      "created": "Load created successfully! Redirecting..."
+    },
+    "errors": {
+      "loadingData": "Error loading data",
+      "userNotFound": "User information not found",
+      "createFailed": "Error creating load"
+    },
+    "descriptionHelp": "You can add additional information about the load such as special requirements, important notes, etc.",
+    "insuranceDescription": "Request insurance coverage for your load. You can receive compensation in case of damage.",
+    "createLoad": "Create Load"
+  },
+  "carbonFootprint": {
+    "title": "Carbon Footprint",
+    "estimated": "Estimated value",
+    "unit": "ton CO₂",
+    "calculating": "Calculating...",
+    "low": "Low",
+    "high": "High",
+    "categories": {
+      "excellent": "Excellent",
+      "good": "Good",
+      "moderate": "Moderate",
+      "high": "High"
+    },
+    "treesEquivalent": "tree equivalent",
+    "kmEquivalent": "km car equivalent",
+    "ecoTips": "Eco Tips",
+    "tips": {
+      "consolidateShipments": "Consolidate shipments",
+      "chooseEcoVehicles": "Choose eco-friendly vehicles",
+      "optimizeRoutes": "Optimize routes",
+      "reducePackaging": "Reduce packaging",
+      "localSuppliers": "Choose local suppliers"
+    },
+    "calculationBased": "Calculation Based On:",
+    "calculationNote": "Calculated based on weight and estimated distance. Actual values may vary."
+  },
+  "common": {
+    "back": "Back",
+    "save": "Save",
+    "saving": "Saving...",
+    "cancel": "Cancel",
+    "continue": "Continue",
+    "required": "Required"
+  },
+  "shipPortfolio": {
+    "title": "Ship Portfolio",
+    "description": "Manage and track your fleet",
+    "addNewShip": "Add New Ship",
+    "addFirstShip": "Add Your First Ship",
+    "searchPlaceholder": "Search ships...",
+    "noShipsFound": "No ships found matching your criteria",
+    "noShipsYet": "You don't have any ships yet",
+    "tryDifferentFilter": "Try different search criteria or clear filters",
+    "createFirstShip": "Click the button below to add your first ship",
+    "shipsShowing": "ships showing",
+    "totalShips": "total",
+    "clearFilters": "Clear Filters",
+    "loading": "Loading ships...",
+    "stats": {
+      "totalShips": "Total Ships",
+      "available": "Available",
+      "ecoFriendly": "Eco-Friendly",
+      "totalDWT": "Total DWT",
+      "averageAge": "Avg. Age",
+      "years": "years"
+    },
+    "filters": {
+      "title": "Search and Filters",
+      "shipType": "Ship Type",
+      "all": "All",
+      "ecoFriendly": "Eco-Friendly",
+      "standard": "Standard",
+      "status": "Status",
+      "available": "Available",
+      "busy": "Busy",
+      "minDWT": "Min DWT",
+      "maxDWT": "Max DWT"
+    },
+    "shipCard": {
+      "imo": "IMO",
+      "available": "Available",
+      "busy": "Busy",
+      "ecoFriendly": "Eco-Friendly",
+      "dwt": "DWT",
+      "nextAvailable": "Available",
+      "viewDetails": "Details",
+      "edit": "Edit"
+    }
+  }
+
+
+
+}
+
